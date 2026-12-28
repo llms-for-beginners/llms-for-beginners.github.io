@@ -1,4 +1,4 @@
-# Research videos
+# LLMs for beginners
 
 Explainer videos about AI papers and the math behind them, made from scripts on this computer.
 
