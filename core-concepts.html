@@ -63,9 +63,9 @@ section.x{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);scro
 #q{margin-top:14px;width:min(100%,360px);background:#171A21;border:1px solid #4A5261;border-radius:9px;color:var(--ink);font:inherit;padding:10px 12px}#q::placeholder{color:#A9B0BC}
 .ix{margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:0 40px;max-width:1700px}.ix>div{padding:14px 0;border-bottom:1px solid var(--line)}.ix p{color:#D0D5DE}.ix .lk{font-weight:700;color:var(--ink);padding:2px 0}.ix .pp{font-size:14px;color:var(--mut);margin-top:4px;line-height:1.7}
 @media(max-width:700px){.tie li{grid-template-columns:1fr}}
-</style></head><body>
+</style></head><body class="nosb">
 <div class="app"><nav class="side" id="side" aria-label="Ideas by chapter"></nav>
-<main><div class="top"><button class="btn" id="sb" type="button" aria-expanded="true" aria-controls="side">Hide list</button>
+<main><div class="top"><button class="btn" id="sb" type="button" aria-expanded="false" aria-controls="side">Show list</button>
 <div><h1>The math behind AI</h1><p class="lead">30 ideas that the papers build on, each with small numbers. A line means “you need this first”. New here? Start at 1 and go in order. The papers are in <a href="index.html">the guide</a>.</p></div>
 <div class="modes" role="group" aria-label="Layout"><button type="button" data-m="tree" aria-pressed="true">Tree</button><button type="button" data-m="both" id="mb" aria-pressed="false" disabled>Both</button><button type="button" data-m="paper" id="mp" aria-pressed="false" disabled>Video</button></div></div>
 <ul class="key" id="key"></ul>
@@ -100,12 +100,12 @@ const pick=k=>{sel=k;const a=k?D[k].need:[];document.querySelectorAll('.e').forE
  document.querySelectorAll('.it').forEach(b=>{const on=b.dataset.go===k;b.setAttribute('aria-current',on);if(on)b.closest('details').open=true});
  $('tg').classList.toggle('on',!!k);$('mb').disabled=$('mp').disabled=!k;$('mp').textContent=k&&!D[k].v?'Text':'Video';$('info').classList.toggle('nov',!!k&&!D[k].v);$('info').innerHTML=k?show(k):'';$('info').scrollTop=0};
 const near=(p,e)=>{const r=e.getBoundingClientRect(),q=p.getBoundingClientRect();if(r.top<q.top||r.bottom>q.bottom)p.scrollTop+=r.top-q.top-q.height/2;if(r.left<q.left+20||r.right>q.right-20)p.scrollLeft+=r.left-q.left-q.width/2};
-const small=()=>innerWidth<900;
+const small=()=>matchMedia('(max-width:900px)').matches;
 const choose=(k,src)=>{if(src==='tree'&&k===sel&&$('tg').dataset.m!=='tree'){pick(null);view('tree');return}
  pick(k);if($('tg').dataset.m==='tree')view('both');near(document.querySelector('.scroll'),$('n-'+k));if(!small())near($('side'),document.querySelector(`.it[data-go="${k}"]`));
  if(innerWidth<1180)$('info').scrollIntoView({block:'start'});else if(src!=='tree'){const r=$('info').getBoundingClientRect();if(r.bottom<80||r.top<0)scrollTo(0,0)}};
 const side=on=>{document.body.classList.toggle('nosb',!on);$('sb').textContent=on?'Hide list':'Show list';$('sb').setAttribute('aria-expanded',on);$('fold').setAttribute('aria-expanded',on);$('fold').setAttribute('aria-label',on?'Hide the list':'Show the list');$('fold').lastChild.textContent=on?'Hide list':'List'};
-$('sb').onclick=()=>side(document.body.classList.contains('nosb'));{let keep=null;try{keep=localStorage.getItem('mlist')}catch(e){}side(!small()&&keep!=='off')}
+$('sb').onclick=()=>side(document.body.classList.contains('nosb'));{let keep=null;try{keep=localStorage.getItem('mlist')}catch(e){}side(!small()&&keep==='on')}
 $('fold').onclick=()=>{const on=document.body.classList.contains('nosb');side(on);try{localStorage.setItem('mlist',on?'on':'off')}catch(e){}};
 document.querySelector('.modes').onclick=e=>{const b=e.target.closest('button');if(b&&!b.disabled)view(b.dataset.m)};
 $('tree').addEventListener('click',e=>{const n=e.target.closest('.n');if(n)choose(n.dataset.k,'tree')});
