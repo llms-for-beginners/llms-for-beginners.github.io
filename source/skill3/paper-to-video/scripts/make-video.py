@@ -1,7 +1,9 @@
 """One command for each stage. Run inside the project folder.
-  python3 make.py check  [preview|full]      narrate new lines, run the automatic review, draw sheet0.jpg, sheet1.jpg ... to look at
-  python3 make.py quick  [preview|full]      the review only, with estimated timing (no voice yet)
-  python3 make.py final  out.mp4 "Title"     full render, sound, chapters"""
+  python3 make-video.py check  [preview|full]      narrate new lines, run the automatic review, draw sheet0.jpg, sheet1.jpg ... to look at
+  python3 make-video.py quick  [preview|full]      the review only, with estimated timing (no voice yet)
+  python3 make-video.py score                      the viewer attention score only: does each picture stay long enough?
+  python3 make-video.py final  out.mp4 "Title"     makes the finished video: draws what is missing, adds sound and chapters, checks that it plays.
+                                             Stopped halfway? Run it again: finished scenes are kept."""
 import sys,os,subprocess as sp,json,glob,re,fcntl
 H=os.path.dirname(os.path.abspath(__file__)); a=sys.argv[1:] or ['help']; py=sys.executable
 def run(*c): return sp.run([py,f'{H}/{c[0]}',*c[1:]]).returncode
@@ -34,10 +36,11 @@ if a[0]=='quick': sys.exit(run('check.py',*(a[1:] or ['preview'])))
 elif a[0]=='check':
     e=sp.run([py,f'{H}/check.py',*(a[1:] or ['preview'])],capture_output=True,text=True)   # finds wrong cue words and code errors before the voice is recorded
     if ' to look at' not in e.stdout: sys.exit((e.stdout+e.stderr)[-1500:])
-    sync(); r=run('check.py',*(a[1:] or ['preview']))
+    sync(); r=run('check.py',*(a[1:] or ['preview'])); run('attention_score.py')
     for f in glob.glob('still/*.png'): os.remove(f)
     if run('render.py','still','all','strip'): sys.exit('drawing failed')
     sheet(); print('The sheets show a picture every 1.4 seconds. Open every sheet and look at each one'+('.' if not r else ', repair every FIX, then run check again.')); sys.exit(r)
+elif a[0]=='score': sys.exit(run('attention_score.py',*a[1:]))
 elif a[0]=='final':
     sync()
     if run('render.py','all') or run('mux.py',*a[1:]): sys.exit('render failed')

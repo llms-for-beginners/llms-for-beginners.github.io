@@ -88,8 +88,8 @@ Two examples:
 
 ## 5. Make, look, repair
 ```
-python3 $SK/scripts/make.py quick          # wording and layout, before recording
-python3 $SK/scripts/make.py check          # records the voice, reviews, draws sheet0.jpg ...
+python3 $SK/scripts/make-video.py quick          # wording and layout, before recording
+python3 $SK/scripts/make-video.py check          # records the voice, reviews, draws sheet0.jpg ...
 ```
 Repair every FIX. Then **open each sheet and look at every picture**, one by one. The checker can't see whether a picture is clear. They show a moment every 1.4 seconds, so you see how each scene builds. For each ask: could I guess the idea with the sound off? Is anything cramped, tiny, crossing, off-center, or empty? Is this a slide full of labels? Repair and run `check` again. Expect 3 rounds.
 
@@ -116,4 +116,4 @@ Before you rate, answer: does the first idea come before any number or name? Is 
 | **Clean look**: readable, filled, centered, no collisions, one meaning per color | 10 |
 | **Rules**: 50 to 70 s, no field jargon, title on frame 1, links, no filler phrases | 5 |
 
-Then render: `python3 $SK/scripts/make.py final <short-name>-preview.mp4 "<paper title>"`
+Then render: `python3 $SK/scripts/make-video.py final <short-name>-preview.mp4 "<paper title>"`

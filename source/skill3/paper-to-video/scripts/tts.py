@@ -1,5 +1,5 @@
 """Narrate every line in script.py into aud/<scene>_<line>.wav and write dur.json. Skips lines already recorded:
-delete a wav to re-record it. Voice files download from GitHub on first use (about 120 MB)."""
+delete a wav to re-record it. Voice files download from GitHub on first use (about 355 MB)."""
 import json,os,re,sys,subprocess
 import numpy as np
 SPEED={'bm_fable':.84,'am_puck':1.0}   # bm_fable speaks much faster than the others; everyone else 1.05

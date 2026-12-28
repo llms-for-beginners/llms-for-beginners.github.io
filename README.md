@@ -2,6 +2,10 @@
 
 Explainer videos about AI papers and the math behind them, made from scripts.
 
+![Map of the papers: which paper builds on which, from the Transformer in 2017 to 2026](docs/papers-map.png)
+
+Each box is a paper, and most have a video. Grey lines mean "builds on", and yellow lines cross into another topic.
+
 ## Where things are
 
 - `source/<folder>/script.py`: what the voice says. `scenes.py`: the drawings.

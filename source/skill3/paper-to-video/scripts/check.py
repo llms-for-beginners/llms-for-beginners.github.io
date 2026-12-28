@@ -21,6 +21,8 @@ def look(s): s in LOOK or LOOK.append(s)
 # ---------- words
 BAN={r"\b(we'll|we will|let's|let us) (look|explore|dive|see|walk|take)|this video|in this (video|paper|preview)":"announces instead of telling. Say the thing itself",
  r"didn't run|did not run|haven't tested":"no notes about tests we didn't run",
+ r"\b(I|we) (checked|timed|measured|ran|tested|trained|tried) (this|it) (here|myself|ourselves|on)|\b(timed|trained|measured|tested|checked) here\b|\bmy (own )?(test|run|measurement)s?\b":"only the paper's own tests. Leave out tests, timings and runs of your own",
+ r"\b(since then|later (papers?|models?|work)|what came of it|years later|today's models)\b":"nothing that came after the paper. Leave it out, unless the paper itself says it",
  r"\b(revolutionary|groundbreaking|game.?chang|cutting.edge|state.of.the.art|unprecedented|remarkabl|incredibl|seamless|leverag|delve|unlock|harness|robust|paradigm|novel|supercharg)":"hype or jargon, use a plain word",
  r"\b(the key|the secret|the real trick|the main thing)\b":"don't decide for the paper what matters most",
  r"thanks for watching|subscribe|stay tuned":"no sign-off phrases",

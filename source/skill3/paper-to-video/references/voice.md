@@ -6,8 +6,8 @@ The narration is made by **Kokoro**, a small open text-to-speech model (82 milli
 `bash $SK/scripts/setup.sh` does all of this once:
 1. makes a Python environment in `~/.cache/paper-video-venv`
 2. `pip install kokoro-onnx soundfile numpy` (plus `cairocffi`, `pillow`, `num2words` for the pictures and the text)
-3. downloads two files (about 120 MB together) from the project's GitHub releases, `github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/`:
-   - `kokoro-v1.0.int8.onnx`: the model, in its smaller 8-bit form
+3. downloads two files (about 355 MB together) from the project's GitHub releases, `github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/`:
+   - `kokoro-v1.0.onnx`: the model, full size. Don't use the smaller 8-bit file (`int8`): it adds a slight hiss
    - `voices-v1.0.bin`: all the voices
 4. records a test clip to listen to
 
@@ -19,17 +19,17 @@ The files are kept in `~/.cache/paper-video-voice`. Set `VOICE_DIR` to use a fol
 ```python
 from kokoro_onnx import Kokoro
 import soundfile as sf
-k = Kokoro('kokoro-v1.0.int8.onnx', 'voices-v1.0.bin')
+k = Kokoro('kokoro-v1.0.onnx', 'voices-v1.0.bin')
 audio, rate = k.create('Hello.', voice='af_heart', speed=1.05, lang='en-us')   # rate is 24000
 sf.write('line.wav', audio, rate)
 ```
 
 - **Voice:** `af_heart` (American English, female), speed 1.05. Set `VOICE=...` for another, for example `am_michael` or `bf_emma`. Use one voice for the whole video. `bm_fable` and `am_puck` rush, so `SPEED` in `tts.py` slows them down.
 - **Time:** very roughly half as long as the speech itself on two processor cores, up to as long as the speech when the computer is busy.
-- **Loudness:** `mux.py` brings the joined sound to -16 LUFS, a normal level for online video.
+- **Loudness:** `mux.py` brings the joined sound to -16 LUFS, a normal level for online video, and compresses it once at 160 kbit/s. Every further compression adds noise, so make web copies with `-c:a copy`.
 
 ## Pronunciation
-`build()` in `scripts/say.py` writes numbers out and spells short forms letter by letter. The caption on screen keeps the normal spelling. Give your own fixes in `script.py`:
+`build()` in `scripts/say.py` writes numbers out and spells short forms letter by letter. The caption on screen keeps the normal spelling. Plurals (RNNs, GPUs), years (1991) and decades (1990s) are handled there: don't add entries like `'GPUs':'G P Us'`, the voice reads "Us" as a word. GeLU (jell-oo), ReLU, SwiGLU and LLaMA are in the built-in list too. Give your own fixes in `script.py`:
 
 ```python
 S = build([...], {'K3': 'K three', 'Kimi': 'kimmy', 'DAPO': 'dappo'})

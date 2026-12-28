@@ -12,8 +12,8 @@ if [ -d aud ] && [ "$old" != "$VOICE" ]; then
   mv aud "aud-$old"; [ -d "aud-$VOICE" ] && mv "aud-$VOICE" aud; rm -f dur.json
 fi
 mkdir -p aud; echo "$VOICE" > aud/voice.txt; echo "voice: $VOICE"
-s=$(date +%s); "$PY" "$K/make.py" check full || echo "(read the FIX and LOOK notes above)"; "$PY" "$K/attention_score.py" || true
+s=$(date +%s); "$PY" "$K/make-video.py" check full || echo "(read the FIX and LOOK notes above)"
 if [ -z "$2" ]; then echo "Only checked. Look at every sheet*.jpg in $R/$1"; exit; fi
-m=$(date +%s); "$PY" "$K/make.py" final "$R/rendered/$2.mp4" "$3"
+m=$(date +%s); "$PY" "$K/make-video.py" final "$R/rendered/$2.mp4" "$3"
 ffmpeg -y -loglevel error -i "$R/rendered/$2.mp4" -frames:v 1 -vf scale=640:360 -q:v 3 "$R/rendered/thumbs/$2.jpg"
 echo "voice and check: $((m-s)) s, render: $(( $(date +%s)-m )) s"
