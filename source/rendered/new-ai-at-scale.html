@@ -48,9 +48,9 @@ footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);color:v
 .fold{display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:2;width:100%;min-height:40px;margin:0 0 8px;padding:0 10px;border:1px solid #4A5261;border-radius:8px;background:#171A21;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}.fold:hover{background:#262B35}.fold:focus-visible{outline:2px solid var(--ink);outline-offset:2px}.fold svg{flex:none}
 .nosb .app{grid-template-columns:52px minmax(0,1fr)}.nosb .side{display:block;overflow:hidden;padding:20px 6px}.nosb .side>div{display:none}.nosb .fold{flex-direction:column;justify-content:center;padding:10px 0;font-size:12px}.nosb .fold svg{transform:rotate(180deg)}
 .nosb #tg[data-m=tree] #tree{max-width:min(1900px,100%)}.nosb #tg[data-m=tree] #loops{max-width:min(2430px,100%)}}
-</style></head><body>
+</style></head><body class="nosb">
 <div class="app"><nav class="side" id="side" aria-label="Videos by category"></nav>
-<main><div class="top"><button class="btn" id="sb" type="button" aria-expanded="true" aria-controls="side">Hide list</button>
+<main><div class="top"><button class="btn" id="sb" type="button" aria-expanded="false" aria-controls="side">Show list</button>
 <div><h1>How big AI models are built, trained and run</h1><p class="lead">Pick a box, or a name in the list. Most have a short video. Dashed frames hold similar papers. New to the math? Start with <a href="new-math-behind-it.html">the core concepts</a>.</p></div>
 <div class="modes" role="group" aria-label="Layout"><button type="button" data-m="tree" aria-pressed="true">Tree</button><button type="button" data-m="both" id="mb" aria-pressed="false" disabled>Both</button><button type="button" data-m="paper" id="mp" aria-pressed="false" disabled>Video</button></div></div>
 <ul class="key" id="key"></ul>
@@ -188,12 +188,12 @@ const pick=k=>{sel=k;const a=k?C[k]||[]:[],b=k?Object.keys(C).filter(j=>C[j].inc
  document.querySelectorAll('.it').forEach(x=>{const on=x.dataset.go===k;x.setAttribute('aria-current',on);if(on)x.closest('details').open=true});
  $('tg').classList.toggle('on',!!k);$('mb').disabled=$('mp').disabled=!k;$('info').innerHTML=k?show(a,b):''};
 const near=(p,e)=>{const r=e.getBoundingClientRect(),q=p.getBoundingClientRect();if(r.top<q.top||r.bottom>q.bottom)p.scrollTop+=r.top-q.top-q.height/2;if(r.left<q.left+20||r.right>q.right-20)p.scrollLeft+=r.left-q.left-q.width/2};
-const small=()=>innerWidth<900;
+const small=()=>matchMedia('(max-width:900px)').matches;
 const choose=(k,src)=>{if(src==='tree'&&k===sel&&$('tg').dataset.m!=='tree'){pick(null);view('tree');return}
  pick(k);if($('tg').dataset.m==='tree')view('both');near(document.querySelector('.scroll'),$('n-'+k));if(!small())near($('side'),document.querySelector(`.it[data-go="${k}"]`));
  if(innerWidth<1180)$('info').scrollIntoView({block:'start'});else if(src!=='tree'&&$('tg').dataset.m==='both'){const b=$('n-'+k).getBoundingClientRect();if(b.top<20||b.bottom>innerHeight-20)$('n-'+k).scrollIntoView({block:'center'})}else if(src==='side'&&$('info').getBoundingClientRect().bottom<80)scrollTo(0,0)};
 const side=on=>{document.body.classList.toggle('nosb',!on);$('sb').textContent=on?'Hide list':'Show list';$('sb').setAttribute('aria-expanded',on);$('fold').setAttribute('aria-expanded',on);$('fold').setAttribute('aria-label',on?'Hide the list':'Show the list');$('fold').lastChild.textContent=on?'Hide list':'List'};
-$('sb').onclick=()=>side(document.body.classList.contains('nosb'));{let keep=null;try{keep=localStorage.getItem('list')}catch(e){}side(!small()&&keep!=='off')}
+$('sb').onclick=()=>side(document.body.classList.contains('nosb'));{let keep=null;try{keep=localStorage.getItem('list')}catch(e){}side(!small()&&keep==='on')}
 $('fold').onclick=()=>{const on=document.body.classList.contains('nosb');side(on);try{localStorage.setItem('list',on?'on':'off')}catch(e){}};
 document.querySelector('.modes').onclick=e=>{const x=e.target.closest('button');if(x&&!x.disabled)view(x.dataset.m)};
 const go=e=>{const j=e.target.closest('.jump'),n=e.target.closest('.n');if(j){if(j.dataset.to)$(j.dataset.to).scrollIntoView(j.dataset.to==='loops'?{block:'start'}:{block:'center',inline:'center'});else choose(j.dataset.pick,'jump')}else if(n)choose(n.dataset.k,'tree')};
