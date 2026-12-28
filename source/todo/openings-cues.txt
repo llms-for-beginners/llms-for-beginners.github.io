@@ -1,0 +1,11 @@
+gig s13 ~ because it shows ~ The score at
+linattn s05 ~ Not without ~ Without softmax
+linattn s05 ~ because scores ~ scores can
+mamba2 s06 ~ Not every ~ The two camps
+mamba2 s06 ~ but the two ~ a large middle
+math/v22 s09 ~ Not in ~ In the paper
+mfl s07 ~ It hands ~ The agent hands
+mp s08 ~ It reads ~ The teacher reads
+mp s12 ~ This way ~ With its own
+mrc s12 ~ No. ~ In the background
+halt s09 ~ But a server ~ A server

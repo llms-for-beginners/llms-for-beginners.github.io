@@ -1,0 +1,6 @@
+One thread: can a model store far more, while each word costs the same work? Everyday picture: a post office. A helper at the door sends each visitor to one counter, and each counter has a few chairs.
+Colors everywhere: words pink, experts and Switch blue, router green, normal model gray, two experts per word purple, traffic and waste orange, trouble red.
+s00 title. s01 post office -> the counters become one big network, then split into experts. How would that look in a model? s02 Figure 2: attention stays, the small network becomes experts and a router. Is one expert enough?
+s03 two experts against one. What if many words want the same one? s04 chairs: one word skips, a spare chair helps, empty chairs waste. How do you spread the words? s05 a penalty from two shares. In code? s05b the paper's own code. Is it as good as two experts?
+s06 race. Does training go smoothly? s07 more digits for the router. What else? s07b smaller start, parts switched off. Better with more experts? s08 yes, same work. Also on the clock? s09 yes. Also on real tasks? s10 mostly. Can it be made small? s11 a teacher and a small student. Other languages? s12 all 101. How large can it get?
+s13 three ways to split. How large did they get? s14 1.6 trillion. Is larger always better? s15 no, open problems. s16 back to the post office.

@@ -1,0 +1,25 @@
+from say import build
+S=build([
+("s00",["How can a model think for a very long time, without getting too expensive? || MiniMax-M1 is an open model from June 2025. | Its paper changes two things: how the model reads, and how it practices."]),
+("s01",["Some models write down a long line of thought before they answer. | More thinking often helps. | But with ordinary attention, every added word costs more than the one before. || Why?"]),
+("s02",["With attention, each new word looks back at all the earlier ones. | So the looks pile up quickly. | Twice as many words need about four times as many looks. || That gets expensive very soon."]),
+("s03",["The cheaper kind is called lightning attention. | It doesn't look back at every word. | It keeps a running summary, like notes in a notebook. | So each new word costs about the same. || But a summary can't keep every detail."]),
+("s04",["Notes are short, and some details get lost. | So the model still has some full attention, too.","It's built from layers. | The text passes through them, one after another. | After seven cheap layers, there's always a full one. || How much does this save?"]),
+("s05",["For a very long text, it needs only about a quarter of the computing that DeepSeek-R1 needs. | So now, long thinking is affordable. || But the model also has to know how to think for long."]),
+("s07",["It has to learn that. | First, it reads more text, mostly science, code, and books. | Then it sees examples of long, careful thinking. | But copying examples is only the start."]),
+("s08",["Next, it practices. | It tries many tasks, and good answers are rewarded. | A known method for this is GRPO. | But here, the model didn't learn to think for longer. || What went wrong?"]),
+("s09",["The authors looked at special words, like however, wait, or recheck. | They are like a fork in the road. | A new line of thought can start here. | But at first, the model hardly ever uses them. || Practice can change that."]),
+("s10",["It starts well. | In a good answer, such a word quickly becomes more likely. | But GRPO has a limit, so that no word changes too much in one go.","Once a word is past the limit, it no longer counts at all. | So these rare, important words are thrown out. || The limit needs a better rule."]),
+("s11",["The paper's answer is called CISPO. | Here's the same word again, far past the limit. | GRPO drops it. | CISPO keeps it, and only limits how strongly it counts. || What does that change for other words?"]),
+("s12",["Take two words. | The first one has only grown a little, so it's still below the limit. | It counts the same in both methods.","The second one is past the limit. | In GRPO, it counts zero. | In CISPO, it counts as much as the limit allows. | So it can go on teaching the model. || But why not just raise the limit?"]),
+("s13",["Another method, DAPO, does that. | But here, it helped less. | The model learns from the same answers many times in a row. | So a word can move past a higher limit, too. || How do the three compare?"]),
+("s14",["The authors tested them on a smaller model, with math problems. | CISPO gets the best scores. | And it gets as good as DAPO in half the training steps. || But the practice doesn't always run smoothly."]),
+("s17",["Sometimes, the model got stuck and repeated itself. | There's a simple sign for that: it's extremely sure of every word.","If this goes on for too long, the answer is stopped. || So what does the big model practice on?"]),
+("s15",["It gets math, logic puzzles, programming, and real bugs from software projects. | A program can check all of these.","Later, open questions are mixed in, such as writing. | There's no simple check for those. | So a second model judges the answers. || But this judge isn't always fair."]),
+("s16",["It liked long answers, even when a short one was better. | So the authors watched for this during the training, and corrected the judge when needed.","Good long thinking is still the goal, though. || So how long may an answer get?"]),
+("s18",["The allowed length grows step by step, until it's twice as long. | The next step only comes when the training is ready for it. || And the effort pays off."]),
+("s20",["At fixing real software bugs, it beats most of the other open models. | It's also strong with long texts. | The paper ranks it among the best open models of its time. | But here, the best closed model is still clearly ahead."]),
+("s21",["To sum up: cheap attention makes long thinking affordable. | And in practice, don't throw rare words away. | Just limit how strongly they count."]),
+],{'MiniMax-M1':'Mini Max M one','MiniMax':'Mini Max','CISPO':'Sis po','DAPO':'Dah po','GRPO':'G R P O','DeepSeek-R1':'Deep Seek R one'})
+KEEP=set()
+PAUSE={'s01_0':1,'s02_0':1.8,'s03_0':1.2,'s04_0':.6,'s04_1':1.8,'s05_0':1,'s07_0':1,'s08_0':1.2,'s09_0':1.2,'s10_0':1.2,'s10_1':1.4,'s11_0':2,'s12_0':1.4,'s12_1':2,'s13_0':1.2,'s14_0':2.2,'s15_0':1,'s15_1':1.2,'s16_0':.8,'s16_1':1,'s17_0':1.6,'s17_1':1.4,'s18_0':1.9,'s20_0':2,'s21_0':1}   # extra seconds after a line

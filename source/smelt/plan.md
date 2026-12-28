@@ -1,0 +1,60 @@
+# SMELT. Thread: a fair race between a normal and a looped model. Everyday picture: editors who pass along a draft; main picture: the stack with its middle half looped.
+
+- s00.1 Title: What if a model used some of its layers twice? This paper tests that fairly, and calls its recipe SMELT.
+- s01.1 More steps, same weights: Think of editors who pass along a draft. Each one improves it a little, and hands it on. A language model works like that, and each editor is a layer.
+- s01.2 More steps, same weights: More layers can improve the draft more. But every new layer must be stored. So why not send the draft through the same layers again? That's called looping. Is it free?
+- s02.1 But looping isn’t free: No. Here, twelve layers run twice. So twenty-four layers run, and each word costs about as much as in a model twice as tall.
+- s02.2 But looping isn’t free: So if the looped model wins, why? Is looping the better design, or did it just get more computing? How can we tell?
+- s03.1 Three budgets: With a fair race. Both models get the same computing for each word. They get the same number of weights, which are the stored numbers.
+- s03.2 Three budgets: And they get the same memory for the text so far, called the KV cache.
+- s03.3 Three budgets: The authors compare nine studies on looping, and only theirs matches all three. But how can you change the weights without changing the computing?
+- s04.1 Why a mixture of experts: With a mixture of experts. Each layer stores many small networks, called experts. A router picks only eight of them for each word.
+- s04.2 Why a mixture of experts: Now add more experts. The weights grow. But still only eight of them work, so the computing hardly changes. What can we build with that?
+- s05.1 The SMELT recipe: Here's the recipe. On the left is the normal model, the baseline. SMELT runs the middle half of its layers twice, and the others once.
+- s05.2 The SMELT recipe: The extra runs cost computing. So SMELT makes every layer narrower. It describes each word with fewer numbers.
+- s05.3 The SMELT recipe: But narrower layers also hold fewer weights. So SMELT adds experts, until the weights are the same again. What happens inside a looped layer?
+- s06.1 Inside one looped layer: First, attention gathers information from other words. Then the router picks the experts. Each part adds its result to what came before.
+- s06.2 Inside one looped layer: In a looped layer, one thing is new. Each result is cut in half before it's added. Why in half?
+- s07.1 Why the half?: Say a layer adds four to a result. If the same layer runs twice, it adds about eight. So the numbers would grow too much.
+- s07.2 Why the half?: With the half, it adds two, and then two more. That's four again. Now the numbers stay under control. But do the budgets really match?
+- s08.1 Paying for the extra layers: Here's a real pair from the paper. The baseline runs twelve layers. SMELT loops six of them, so eighteen layers run.
+- s08.2 Paying for the extra layers: The computing grows with the number of layers, and with the square of the width. So a narrower model can run more layers.
+- s08.3 Paying for the extra layers: SMELT gets just narrow enough, and the computing is almost the same. What about the weights?
+- s09.1 Getting the weights back: The narrower layers lost some weights. So the authors give every layer half as many experts again.
+- s09.2 Getting the weights back: In the end, all three budgets match within a few percent. That's a fair race. But why loop the middle half, and why twice?
+- s10.1 Test 1: which layers?: The authors tried it out on smaller models. The first question was which layers should loop.
+- s10.2 Test 1: which layers?: They tried everything, from no loop to looping every layer. The error was lowest when the middle half looped.
+- s10.3 Test 1: which layers?: They say the first and last layers have special jobs. So those do better with their own weights. Next, how deep should the model be?
+- s11.1 Test 2: how deep?: The normal model does best when twelve layers run. SMELT does best with eighteen.
+- s11.2 Test 2: how deep?: Both store twelve layers. So a looped model prefers to be deeper and thinner. Would a third pass help even more?
+- s12.1 Test 3: how many times?: No. Two passes give the lowest error. Every extra pass must be paid for, so the layers get even thinner.
+- s12.2 Test 3: how many times?: That explains the name: a sparse mixture of experts, whose middle layers loop twice. But these were small models. Does it still win when they grow?
+- s13.1 Training 32 models: To find out, the authors train models in four sizes. They always train a pair: one normal model, and one SMELT.
+- s13.2 Training 32 models: Each model learns at a steady speed. At six points, a copy branches off, slows down and finishes.
+- s13.3 Training 32 models: So one long run gives six finished models. What decides how fast the error falls?
+- s14.1 What makes the error shrink: The authors use a formula with three parts. The first is a floor that never goes away. The second shrinks when the model gets bigger. The third shrinks with more training text.
+- s14.2 What makes the error shrink: Now spend ten times more on training. The part above the floor shrinks for both models. For SMELT, it shrinks a little more. Does such a small lead matter?
+- s15.1 Less computing for the same error: It does. These are the two curves from the formula. They're close, so let's zoom in.
+- s15.2 Less computing for the same error: Follow the arrow. Both ends have the same error, but SMELT gets there with about one seventh less computing.
+- s15.3 Less computing for the same error: And the saving grows with the training budget. But does a lower error also mean better answers?
+- s16.1 Better answers too: Yes. On tests with free answers, SMELT wins every single pair. On a broad mix of tasks, it wins most of them.
+- s16.2 Better answers too: And it wins by more than the lower error predicts. On both tests, that extra grows with the size of the model. So where does SMELT help most?
+- s17.1 Which texts gain most: Most of all with computer code. Finance and math come next. Web pages gain the least, but they gain too.
+- s17.2 Which texts gain most: The authors see a link to structure. Code has strict rules, and web text is looser. Does anything else make the gain larger?
+- s18.1 Long texts and examples: Yes, length. Long texts gain about one and a half times as much as short ones.
+- s18.2 Long texts and examples: Solved examples in the prompt help too. With just one example, SMELT's lead about doubles. Why would a second pass help with examples?
+- s19.1 The same experts?: To find out, the authors compare the two visits to the same layer. First, does the router pick the same eight experts again?
+- s19.2 The same experts?: Only partly. With many experts to choose from, two or three stay the same. The others are new. So does the second visit do a different job?
+- s20.1 What does it add?: Not really. On the second visit, the layer adds more than the first time. And it pushes the result in a similar direction.
+- s20.2 What does it add?: So the second visit doesn't erase the first one. It makes it stronger. But does it also look at the same words?
+- s21.1 Where does it look?: Mostly, yes. Attention decides where to look, and what to take from there. Where it looks stays nearly the same.
+- s21.2 Where does it look?: What it takes from there changes more. And one place gets much less attention the second time. Which place is that?
+- s22.1 Closing brackets: It's the very first piece of the text. A small task shows this. The model has to close brackets in the right order, and it sees four solved examples.
+- s22.2 Closing brackets: On the first visit, one part of the attention looks mostly at that first piece. It says nothing about the task. This is called an attention sink.
+- s22.3 Closing brackets: On the second visit, the sink almost disappears. Now it looks mostly at the solved examples, where the answer is. Does that only happen with brackets?
+- s23.1 On ordinary text: No. On ordinary text, the second visit also looks less at the first piece, in nearly every part of the attention.
+- s23.2 On ordinary text: In the normal model, the sink gets stronger in later layers. The second visit turns that around. The authors suspect that this is linked to the gain from examples. So is everything explained?
+- s24.1 What stays open: Not yet. The recipe was found on small models. Larger ones might prefer another loop.
+- s24.2 What stays open: The authors match the amount of computing, not the time on real hardware. And exactly why the second visit helps is still open.
+- s25.1 In short: To sum up: SMELT runs the middle half of its layers twice. It pays with narrower layers, and adds experts to keep the weights.
+- s25.2 In short: For about the same cost, it makes fewer errors. It's as if the same editors read the draft once more, and improved it again.

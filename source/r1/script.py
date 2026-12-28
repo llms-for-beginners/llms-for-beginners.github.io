@@ -1,0 +1,26 @@
+from say import build
+S=build([
+("s00",["Can a language model learn to think, only by being told right or wrong? That's the question behind DeepSeek-R1."]),
+("s01",["Usually, people write down how to solve a problem, step by step, and the model imitates that. But this takes a lot of work. And the model only learns to think the way people do.","But there may be another way."]),
+("s02",["DeepSeek tries something else. The model gets hard questions, and at the end, only the result is checked. How it gets there is up to the model. That sounds like a bold idea."]),
+("s03",["To find out, they train two models. R1-Zero is the pure experiment: only practice, no worked examples. R1 is the finished model, with a few more steps in between.","First, the experiment. How does R1-Zero practice?"]),
+("s06",["It answers each question many times. Answers that are better than the group average become more likely. The others become less likely. This method is called GRPO.","But how does it know which answers are better?"]),
+("s05",["It gives points for two things. Is the answer right? For math, a rule compares the result. For code, tests are run. And is the form right, with the thinking in its place?","They use no judge model here, so no second network that rates the answers. In long training, the model can find tricks to please a judge, without really getting better.","And what does this form look like?"]),
+("s04",["It has two parts. First, think, between two markers. Then, give the answer. What the thinking should look like is not said.","So how far does R1-Zero get with this kind of practice?"]),
+("s07",["Here is a hard math competition. At the start, the model solves about one problem in six. At the end, it's more than three out of four. And that's without worked examples.","And something changed along the way."]),
+("s08",["The answers got longer and longer. The model discovered that it helps to think for longer. Nobody told it to.","So what does it do with all that thinking?"]),
+("s09",["It starts to check itself. Words like wait, but, or mistake appear 5 to 7 times as often as at the start. What does that look like?"]),
+("s10",["In one example, the model stops in the middle of a calculation. It writes: wait, that's an aha moment. Then it goes back, and starts again from the beginning.","For the authors, that was an aha moment too. Still, this model isn't ready to use."]),
+("s11",["Its thoughts are hard to read, and it mixes English and Chinese. And it has only practiced things like math and code. Following instructions, for example, isn't its strength.","That's what the second model is for: R1. How is it trained?"]),
+("s12",["It's trained in several stages. First come a few thousand good examples, with thinking that's pleasant to read.","Then practice, like before. There are extra points for staying in one language.","That takes care of the thinking. But what about other tasks, like writing?"]),
+("s13",["For the next stage, the model writes many solutions, and only the good ones are kept. Examples of other tasks are added, like writing. The model learns from all of them.","And finally, there's another round of practice. Now with checked tasks, and also with judge models, for being helpful and safe.","But a model can learn to trick its judges."]),
+("s15",["The authors are careful. They use the judges only at the end, for the last 400 steps. With more, the points kept rising, but the model got worse at programming.","Now R1 is done. So what did each stage bring?"]),
+("s14",["After the first examples, instructions work much better, but math gets worse. The practice brings most of the math back. At the end, both are good.","But R1 is a huge model. A small one should be able to learn this, too."]),
+("s16",["Small models learn from the 800,000 examples of the big one. That's called distillation.","Even a very small model gets good at this. On the math competition, it beats GPT-4o, which doesn't think first.","But maybe a small model could just practice on its own, like R1-Zero."]),
+("s17",["They tried that, too, with a somewhat larger one. Practicing on its own gets it this far. But learning from the big one gets it much further.","So somebody has to practice first. What does that take?"]),
+("s18",["It takes hard questions, a reliable way to check the answers, and enough computing power.","For writing, for example, there's no simple check. So this way of learning isn't enough there. And there are things that R1 can't do yet."]),
+("s19",["It can't use tools, such as a search engine or a calculator. It sometimes thinks too long about simple questions. And in other languages, it may mix them, or answer in English."]),
+("s20",["To sum up: ask a hard question. Let the model find its own way. And check only the answer. It learns to think longer, and to correct itself."]),
+],{'R1-Zero':'R one Zero','DeepSeek-R1':'Deep Seek R one','R1':'R one','GRPO':'G R P O','GPT-4o':'G P T four oh'})
+KEEP=set()
+PAUSE={'s01_0':.8,'s02_0':.8,'s03_0':1.2,'s04_0':1.2,'s05_0':1.2,'s05_1':.6,'s06_0':1.6,'s07_0':1.6,'s08_0':1.2,'s09_0':1.9,'s10_0':1.4,'s11_0':1.6,'s12_0':1,'s12_1':1.4,'s13_0':1.4,'s13_1':1.6,'s14_0':2,'s15_0':1.6,'s16_0':1,'s16_1':1.6,'s17_0':1.6,'s18_0':.8,'s18_1':.8,'s19_0':1.4,'s20_0':1.2}   # extra seconds after a line

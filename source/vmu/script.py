@@ -1,0 +1,37 @@
+import sys; sys.path.insert(0,'/home/stickbot/Downloads/research-videos/source')
+from say import build
+S=build([
+("s00",["Muon is a different way to train a language model. It did well on small models. This paper asks: can it also train large ones?"]),
+("s01",["A language model is made of many numbers, called weights. In training, it makes a guess, and finds out how wrong it was. Then every weight gets a suggestion: a bit up, or a bit down.",
+ "The optimizer turns these suggestions into a step. Most large models use one called AdamW. It handles each number on its own. What could it miss?"]),
+("s02",["Think of a choir. If a few voices are very loud, you hardly hear the others.",
+ "In a model, the weights sit in large grids. A step for a grid is like the choir. It's a mix of many directions. A few of them are strong, and most are weak. So the model learns mostly along those few.",
+ "Muon makes all directions about equally strong. So the quiet ones can learn, too. But how do you do that for a huge grid?"]),
+("s03",["Muon puts the grid through one formula, again and again. Watch the bars. Each round lifts the quiet directions, and the loud ones stay near the line.",
+ "After five rounds, they're all about equally strong. Ten rounds would be more exact. But in the authors' tests, that didn't give a better model. The next step is a large model."]),
+("s04",["At first, Muon learned faster than AdamW. But the longer they trained, the smaller its lead became. Some weights kept growing, and got too large.",
+ "The fix is called weight decay. With every step, all weights shrink a tiny bit. AdamW does this already.",
+ "Now Muon stays ahead until the end. But there was a second problem."]),
+("s05",["The size of Muon's step depended on the shape of the grid. The longer the grid, the smaller the step for each number. So some grids learned too slowly.",
+ "The fix: multiply each step by a number that fits the longest side of the grid. Now all grids learn at a similar pace.",
+ "The steps are also about as large as AdamW's. So the settings that people found for AdamW still work. What does the whole update look like?"]),
+("s06",["First comes the evening out: the same lines run five times.",
+ "Then the second fix: a step size that fits the grid. At the end, all weights shrink a little, and the model takes its step.",
+ "This needs the whole grid. But a large model is spread over many cards. So the cards have to get the whole grid first."]),
+("s07",["Each card keeps only one slice of the grid. That's fine for AdamW, because it handles each number on its own. But Muon has to see all slices together.",
+ "So each card collects the missing slices, and evens out the whole grid. Then it keeps its own slice, and throws the rest away.",
+ "This hardly takes any extra time. And Muon even saves memory: it keeps one extra number for each weight, and AdamW keeps two. Then comes the comparison."]),
+("s08",["The authors trained models of five sizes, with AdamW and with Muon. Then they asked: how much computing does it take to get equally good?",
+ "Muon needed only about half. But these models were still quite small. What about a larger one?"]),
+("s09",["They trained one, and called it Moonlight. It's a mixture of experts: many small networks, and each word uses only a few of them. For a fair test, they trained the same model with AdamW, too.",
+ "After the same amount of text, Muon's version did better on most tests. It was especially strong in code and math.",
+ "On one test, it did a little worse. Next, it's trained all the way."]),
+("s10",["They compared it with an earlier model of the same size. That one was trained with AdamW, on the same amount of text. Moonlight did better on every test they report. But why does Muon work so well?"]),
+("s11",["The authors looked inside the trained grids. In almost all of them, the directions were more even with Muon than with AdamW. That fits the idea: the quiet voices got to learn, too.",
+ "The difference was largest in the part that picks the experts. But Muon isn't always the better choice."]),
+("s12",["In another test, they also took a finished public model, and trained it a little more. There, Muon was no better than Adam, and sometimes a bit worse. So it's best to use it from the start.",
+ "And Muon only works on grids. The other parts of the model still use AdamW."]),
+("s13",["To sum up: Muon makes the quiet directions as strong as the loud ones. With two small fixes, it also works for large models. And it needs only about half the computing."]),
+],{'AdamW':'adam W'})
+KEEP=set()
+PAUSE={'s01_0':1,'s01_1':1.2,'s02_0':1.2,'s02_1':1.2,'s02_2':1.5,'s03_0':1.5,'s03_1':1.5,'s04_0':1.2,'s04_1':1,'s04_2':1.5,'s05_0':1.2,'s05_1':1.2,'s05_2':1.5,'s06_0':1.2,'s06_1':1.8,'s06_2':.8,'s07_0':1.2,'s07_1':1.8,'s07_2':1.5,'s08_0':.8,'s08_1':1.5,'s09_0':1.8,'s09_1':1.2,'s09_2':2.9,'s10_0':3.6,'s11_0':1.5,'s11_1':1.2,'s12_0':1.8,'s12_1':1.5,'s13_0':1.5}

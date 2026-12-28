@@ -1,0 +1,107 @@
+# folder  voice    one voice for each group of core-concepts videos, chosen on 27 December. Change a voice here, then run render.sh check and render again. Voices: af_heart, am_michael, am_puck, bm_fable
+# How a network learns
+math/v1 af_heart   # Dot product
+math/v2 af_heart   # A layer, a curve
+math/v3 af_heart   # Softmax and loss
+math/v4 af_heart   # The chain rule
+math/v5 af_heart   # Gradient descent
+# Keeping deep networks stable
+math/v6 bm_fable   # Shortcuts
+math/v7 bm_fable   # Normalization
+math/v8 bm_fable   # Overfitting
+# Attention and memory
+math/v9 am_michael   # Embeddings
+math/v10 am_michael   # Attention
+math/v11 am_michael   # Many heads
+math/v12 am_michael   # Rotary positions
+math/v13 am_michael   # KV cache
+math/v14 am_michael   # Linear attention
+math/v15 am_michael   # Gates and delta
+# Making it big
+math/v16 af_heart   # Counting
+math/v17 af_heart   # Scaling laws
+math/v18 af_heart   # Mixture of experts
+math/v19 af_heart   # Quantization
+math/v20 af_heart   # Splitting
+# Learning from feedback
+math/v21 af_heart    # Choosing a word
+math/v22 af_heart    # Entropy and KL
+math/v23 af_heart    # Fine-tuning
+math/v24 af_heart    # Policy gradient
+math/v25 af_heart    # PPO
+math/v26 af_heart    # DPO and pairs
+# Learning to reason
+math/v27 am_michael    # Step by step
+math/v28 am_michael    # GRPO
+math/v29 am_michael    # Credit for steps
+math/v30 am_michael    # Loops
+# paper videos
+chess am_michael   # Understanding Reasoning
+cmp3 am_michael   # nemotron-qwen4-glimmer-compared
+dapo am_michael   # DAPO
+deltan bm_fable   # DeltaNet in parallel
+dory af_heart   # Dory 2.0
+dpo af_heart   # DPO
+drg am_michael   # Dr. GRPO
+excur am_puck   # RL Excursions
+fastw am_michael   # Fast weight programmers
+gdn1 af_heart   # Gated Delta Networks
+gig am_michael   # GiGPO
+grpo af_heart   # GRPO (DeepSeekMath)
+halt am_michael   # Halting Heads
+ig am_michael   # InstructGPT
+interplay af_heart   # Interplay
+k3prev am_michael   # Kimi K3
+kimil af_heart   # Kimi Linear
+lcv2 bm_fable   # Looped ConvNeXt
+linattn am_michael   # Transformers are RNNs
+llm1 af_heart   # LLaMA
+loopie am_puck   # Loopie
+looptitan bm_fable   # LoopTitan
+ltv am_puck   # Looped Transformers
+mamba1 am_michael   # Mamba
+mamba2 am_michael   # Mamba-2
+mfl af_heart   # Mini-Frontier-Lab
+mm bm_fable   # MiniMax-M1 (CISPO)
+mopd am_michael   # mopd-preview
+mp am_michael   # MOPD
+mrc am_puck   # MRC networking
+olmo af_heart   # Olmo 3
+ouro af_heart   # Ouro
+ppo af_heart   # PPO
+qnext af_heart   # Qwen models
+r1 af_heart   # DeepSeek-R1
+recall am_michael   # What attention recalls
+rlp bm_fable   # RLP
+sao af_heart   # SAO
+scal bm_fable   # Scaling looped models
+smelt am_puck   # SMELT
+sparse am_michael   # Sparse Layers
+vprev af_heart   # rl-post-training-preview
+tf af_heart   # The Transformer
+think am_puck   # Do Loops Count as Reasoning Steps?
+tulu am_michael   # Tülu 3
+ut af_heart   # Universal Transformers
+v17 af_heart   # The first at scale
+vaw am_michael   # AWQ
+vcl bm_fable   # Cluster-optimal experts
+vds af_heart   # DeepSeekMoE
+ved af_heart   # TensorRT Edge-LLM
+vgp am_michael   # GPTQ
+vmg1 am_michael   # Megatron-LM
+vmg2 am_puck   # Megatron-LM on clusters
+vms am_michael   # MegaScale
+vmu am_michael   # Muon at scale
+vrl af_heart   # better1-rl-post-training-explained
+vsg af_heart   # SGLang
+vsw af_heart   # Switch Transformers
+vtl bm_fable   # TensorRT LLM
+vtn bm_fable   # TensorRT
+vtr af_heart   # Beyond trial and error
+vtt am_puck   # TorchTitan
+vv3 am_puck   # Insights from DeepSeek-V3
+vvl am_michael   # vLLM
+vzr am_michael   # ZeRO
+engram am_michael   # Conditional memory (Engram)
+wsp am_puck   # Looped weight-space programming
+wspprev am_michael   # Looped weight-space programming, preview

@@ -1,0 +1,31 @@
+from say import build
+S=build([
+("s00",["You've talked to a language model for hours. How does it still find something you said at the start? Three open models solve this in three ways."]),
+("s01",["At the start, you say when your train leaves. Two hours later, you ask about it. Now the model has to look back.",
+ "A language model works in many steps, called layers. In a normal Transformer, each layer keeps notes on every word, and looks back at all of them.",
+ "So the longer you talk, the more notes there are, and they fill up the memory. A model can also remember with fewer notes."]),
+("s02",["All three models share one basic idea. Most of their layers remember in a cheap way.",
+ "Only a few layers look back at the older parts, like your train time. So what's the cheap way? That's where the three models differ."]),
+("s03",["Nemotron 3 Nano, from NVIDIA, keeps a running summary. Every new word updates it, but it never gets longer.",
+ "Most of the layers that remember work like this. They're called Mamba 2. But in a short summary, details can get lost, like the exact time.",
+ "So six layers use normal attention. They can still look up the exact words. But what if something changes along the way?"]),
+("s04",["Say you wanted a window seat, and later you want the aisle. Qwen 4, from Alibaba, uses a memory of fixed size that can replace the old fact with the new one.",
+ "Three layers in a row work like this. They're called Gated DeltaNet. The fourth one looks back, but not at everything. A small helper picks the parts worth reading.",
+ "This group of four is repeated ten times. It can also be simpler."]),
+("s05",["Muse Glimmer, from Meta, uses a short window. Most of its layers only see the last part of the conversation. Everything older is out of view.",
+ "But your train time is out of view too. So every fourth layer looks at the whole text. Now let's ask all three: when does the train leave?"]),
+("s06",["Nemotron has its summary, and a few layers that can look up the exact words.",
+ "Qwen 4 lets its helper fetch the parts that look useful.",
+ "In Glimmer, the window has moved on. But every fourth layer can still read everything. So all three can get there. What's the price?"]),
+("s07",["A summary is small, but details can get lost. A helper reads only a little, but it has to pick the right parts.",
+ "A window is simple. But the layers that see everything still need notes on the whole text. And memory isn't the only cost."]),
+("s08",["Every new word also takes work. Nemotron and Qwen 4 have many small experts, and use only a few for each word. So only about a tenth of the model is working.",
+ "Muse Glimmer has no experts, so all of it works on every word. Its team found that this made better use of the computing power in their tests. And how did the models learn?"]),
+("s09",["Nemotron read a huge amount of text. Then it learned from worked examples, and after that from rewards.",
+ "Glimmer learned from a larger model from Meta, called Muse Spark. It copied how that model guesses the next word. It also practiced using tools.",
+ "For Qwen 4, the model card only names the stages, without details. So what should you remember?"]),
+("s10",["To sum up: one problem, and three ways to solve it. A running summary, a memory that can be rewritten, and a short window.",
+ "And all three keep a few layers that can look far back. That's how your train time can still be found."]),
+],{'Qwen 4':'Kwen four','Mamba 2':'Mamba two','NVIDIA':'en vidia','Nemotron':'neemo tron','DeltaNet':'delta net'})
+KEEP=set()
+PAUSE={'s01_0':1,'s01_1':1.2,'s01_2':1.5,'s02_0':1,'s02_1':1.5,'s03_0':1,'s03_1':1.2,'s03_2':1.8,'s04_0':1.2,'s04_1':1.5,'s04_2':1.8,'s05_0':1.2,'s05_1':1.8,'s06_0':1,'s06_1':1,'s06_2':1.8,'s07_0':1.2,'s07_1':1.8,'s08_0':1.2,'s08_1':1.8,'s09_0':1.2,'s09_1':1.2,'s09_2':1.2,'s10_0':1.2,'s10_1':1.8}

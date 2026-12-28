@@ -1,0 +1,263 @@
+chess s02 ~ With chess, because the rules ~ In chess, the rules
+chess s04 ~ That's step two, where a model ~ In step two, a model
+chess s07 ~ Yes, and you can see it here. This ~ This
+chess s10 ~ No, the order matters. If ~ If
+chess s08 ~ Yes, as a score with two parts: ~ This score has two parts:
+chess s12 ~ Not on this hard puzzle, where the model ~ Before practice, on this hard puzzle, the model
+dapo s16 ~ Not here, because the tie ~ The tie
+dapo s17 ~ From a simple rule: ~ The rule is simple:
+dapo s08 ~ No, and that's the second problem. Say ~ Say ~ if all are wrong. ~ if all are wrong. That's the second problem.
+dapo s10 ~ Not equally, and that's the third problem. GRPO ~ GRPO ~ weighs the same. ~ weighs the same, and that's the third problem.
+dapo s12 ~ Yes, and that's the fourth problem. Answers ~ Answers ~ That confuses the model. ~ That confuses the model, and it's the fourth problem.
+dapo s19 ~ Only with care, the authors warn. Even ~ The authors warn that even
+dapo s18 ~ Yes, something new appears during the training. At ~ At
+dpo s02 ~ Yes, DPO ~ DPO
+dpo s06 ~ More than you'd expect. The ~ The
+dpo s09 ~ Yes, with one setting, called ~ DPO has one setting for this, called
+dpo s15 ~ The size, for one. The ~ The
+drg s04 ~ No, a popular family of raw models, Qwen 2.5, works ~ There's a popular family of raw models, Qwen 2.5, that works
+drg s05 ~ That's the famous aha moment, when a model stops and rethinks. And yes, it's already there before the practice. ~ There's a famous aha moment, when a model stops and rethinks. The authors look for it before the practice, and it's already there.
+drg s11 ~ The very hard ones ~ Look at the very hard ones
+drg s16 ~ No, the authors found the problem ~ The authors searched for the problem
+drg s14 ~ It does, and you can see it in the length. With ~ Look at the length. With
+drg s15 ~ Wrong answers in particular. And the ~ Wrong answers in particular get shorter, and the
+drg s19 ~ Quite far, with a simple recipe. On ~ The authors use a simple recipe. On
+engram s03 ~ That's the idea of this paper. Beside ~ Beside
+engram s11 ~ In a small model, yes. The ~ The authors try it in a small model. The
+engram s14 ~ It does, so the ~ The
+fastw s09 ~ No, it only takes a few lines. First ~ Here it is in a few lines. First
+fastw s19 ~ Very little, as these two bars show. Without ~ These two bars show the speed. Without
+gig s05 ~ Yes, because all ~ All
+gig s12 ~ No, because it ~ GRPO looks at the whole attempt. So it
+gig s13 ~ It is, because it shows ~ The score at the end shows
+gig s14 ~ Not much, as these three parts of the authors' code show. First ~ Here are three parts of the authors' code. First
+gig s16 ~ Yes, GiGPO ~ GiGPO
+gig s18 ~ Yes, because without ~ Without
+gig s15 ~ Yes, in ~ In
+gig s19 ~ Almost nothing, because most ~ Most
+gig s20 ~ Yes, because situations ~ For GiGPO, situations
+grpo s02 ~ From the web, where it's hidden ~ There's a lot of math on the web, but it's hidden
+grpo s11 ~ Much the same as in PPO. Good ~ It works much like PPO. Good
+interplay s02 ~ Because these ~ These
+interplay s14 ~ No, with ~ With
+interplay s17 ~ Yes, on ~ On
+kimil s04 ~ That's the new part. The memory has ~ The new memory has
+kimil s02 ~ Not on its own. Exact ~ Exact
+kimil s10 ~ Yes, something that models usually need. Attention ~ Attention
+kimil s14 ~ Yes, because full ~ Full
+lcv2 s09 ~ Yes, a little. | Gray ~ Gray
+lcv2 s11 ~ It does. | Here ~ Here
+lcv2 s14 ~ No. | The ~ The
+lcv2 s17 ~ No. | When ~ When
+linattn s04 ~ Because we left ~ So far, we left
+linattn s05 ~ Not without a replacement, because scores can ~ Without softmax, scores can
+linattn s13 ~ No, because in ~ In
+linattn s11 ~ There is, once you see the ~ Think of the
+linattn s17 ~ Not always, because in ~ In
+linattn s18 ~ That's still open, because ELU ~ ELU
+loopie s05 ~ It might. | Early ~ Early
+loopie s06 ~ Yes, but not at once. | At ~ At
+loopie s07 ~ With a recipe in three steps. ~ The recipe has three steps.
+loopie s14 ~ No, the ~ The
+loopie s17 ~ No. | It ~ It
+looptitan s04 ~ With the model ~ Take the model
+looptitan s07 ~ Yes. | Train ~ Train
+looptitan s12 ~ It does. | With ~ With
+looptitan s11 ~ It is. | With ~ With
+looptitan s14 ~ Almost. | This ~ This
+looptitan s15 ~ Yes. | Just ~ You could just
+looptitan s17 ~ With a strong ~ You need a strong
+looptitan s20 ~ There are limits. | The ~ The
+ltv s09 ~ Not always. | Take ~ Take
+ltv s10 ~ It can. | In ~ In
+ltv s13 ~ No. | Another ~ Another
+mamba2 s06 ~ Not every one, but the two camps ~ The two camps
+math/v22 s09 ~ Not in the paper's own tests. There, another ~ In the paper's own tests, another
+math/v27 s03 ~ It can, and this ~ This
+math/v27 s06 ~ No, because with ~ With
+mfl s02 ~ There are many, and each ~ Each
+mfl s07 ~ Not the agent itself. It hands ~ The agent hands
+mfl s08 ~ It is, because in ~ In
+mm s03 ~ Yes, with a kind called ~ The cheaper kind is called
+mm s04 ~ Not always. | So ~ Notes are short, and some details get lost. | So
+mm s17 ~ Not always. | Sometimes ~ Sometimes
+mm s16 ~ Not quite. | It ~ It
+mp s08 ~ It doesn't write an answer of its own. It reads ~ The teacher reads
+mp s12 ~ Always on its own. If ~ If ~ This way, it learns ~ With its own texts, it learns
+mp s13 ~ Hardly ever, because as ~ As
+mp s18 ~ Yes, Xiaomi ~ Xiaomi
+mp s16 ~ Surprisingly, no, as this test shows. They ~ The team tested it. They ~ And the student got worse ~ Surprisingly, the student got worse
+mp s17 ~ Yes, by doing it again. The ~ You can do it all again. The
+mp s19 ~ It can be shared. Every ~ Every
+mrc s05 ~ Because of the switches. | A ~ A
+mrc s06 ~ Shorter trips. | The ~ The
+mrc s12 ~ No. | In ~ In
+mrc s18 ~ No. | Some ~ Some
+mrc s19 ~ Yes. | If ~ If
+olmo s02 ~ There are six, and in the first three, the ~ In the first three steps, the
+olmo s03 ~ With a huge ~ There's a huge
+olmo s04 ~ No, so a ~ A
+olmo s06 ~ With small tests, where one ~ They run small tests. One
+olmo s07 ~ It does, because after ~ After
+olmo s10 ~ Not always, as the team found out. They ~ The team tried it. They
+olmo s13 ~ Olmo doesn't, because if ~ If
+olmo s16 ~ Eight weeks ~ The training ran for eight weeks
+olmo s17 ~ No, because on ~ On
+ouro s06 ~ The people who run the model. Turn ~ It works like a dial, for the people who run the model. Turn
+ouro s12 ~ Yes, and this chart shows it. The ~ The
+ouro s17 ~ They seem to, because with ~ With
+ppo s10 ~ Very little, because in ~ In
+ppo s15 ~ Yes, here a ~ Here, a
+qnext s05 ~ Usually not, as in this example. The ~ Take this example. The
+qnext s06 ~ In the tests, almost nothing. With ~ The team tests it. With
+qnext s10 ~ With the phrase table. The ~ Here's the phrase table. The
+qnext s15 ~ No, because in ~ In
+r1 s11 ~ Not quite, because its ~ Its
+r1 s15 ~ Yes, so the ~ The
+r1 s16 ~ Yes, because small ~ Small
+r1 s18 ~ Three things: hard ~ It takes hard
+rlp s04 ~ With chances. | Without ~ Without
+rlp s09 ~ Not much, since any text will do when no answer key is needed. ~ This method needs no answer key, so any text will do.
+rlp s13 ~ It does cost ~ The thinking costs
+sao s03 ~ No, because the ~ The
+sao s05 ~ Waiting for a group. A ~ A
+sao s06 ~ SAO can, because it uses ~ SAO uses
+sao s12 ~ Text that the agent didn't write. An ~ An
+sao s16 ~ It does, while ordinary GRPO soon collapsed in their test. ~ In the authors' test, ordinary GRPO soon collapsed.
+sao s20 ~ In these tests, yes. Without ~ The authors test that. Without
+scal s09 ~ It does. | On ~ On
+scal s14 ~ No, it writes less. | Think ~ Think
+scal s15 ~ It isn't. | The ~ The
+sparse s03 ~ With experts, so instead of one big block, there are eight small ones. ~ Instead of one big block, there are eight small ones, called experts.
+sparse s10 ~ Yes, most of the time. In ~ In
+sparse s11 ~ It does, because after ~ After
+sparse s14 ~ Yes, after ~ After
+sparse s17 ~ Not quite, because all ~ All
+tf s04b ~ No. | Every ~ Every
+tf s06 ~ For the values. ~ Now the values come in.
+tf s07a ~ From bottom ~ Read this picture from bottom
+tf s09 ~ No. | The ~ The
+tf s13 ~ It could, because in ~ In
+tf s17 ~ Yes. | With ~ With
+think s07 ~ No. | The ~ The
+think s14 ~ It can. | Halfway ~ Halfway
+tulu s08 ~ That's stage three, where it ~ In stage three, it
+tulu s18 ~ Not yet, because the ~ The
+ut s02 ~ It does, even for a simple ~ Take a simple
+ut s06 ~ You can choose, because the ~ The
+ut s07 ~ No, some ~ Some
+ut s17 ~ Adding long numbers does. ~ Take adding long numbers.
+v17 s06 ~ Not right away, because a ~ A
+v17 s07 ~ Not by itself, because the ~ The
+v17 s08 ~ It does, because without ~ Without
+v17 s12 ~ No, they help with translation, too. ~ The authors also try translation.
+v17 s12b ~ It can, and here ~ Here
+vaw s03 ~ No, and the ~ The
+vaw s12 ~ Yes, this ~ This
+vcl s12 ~ Not yet. | The ~ The
+vds s02b ~ That's the hope, and some ~ Some
+vds s07 ~ In a small test, yes. ~ Here's a small test.
+vds s11 ~ It seems so, as this test shows. Normally ~ Normally
+vds s15 ~ Yes, after some extra training. It's ~ The model first gets some extra training. Then it's
+vgp s07 ~ Not by itself, because this idea alone is slow. ~ On its own, this idea is slow.
+vgp s11 ~ For the largest model, it does. ~ Here's the largest model.
+vgp s12 ~ Yes, although the ~ The
+vmg2 s04 ~ They do. ~ If the whole text came at once, the later cards would just wait.
+vmg2 s06 ~ Yes. | So ~ So
+vmg2 s14 ~ Two things. | The ~ The
+vms s03 ~ It does, because a ~ A
+vms s06 ~ It wasn't at first, because all ~ At first, all
+vms s08 ~ It does, so it happens ~ Saving happens
+vms s10 ~ Not at first, because in ~ In
+vsg s04 ~ It could, because when ~ When
+vsg s14 ~ Someone might, because the ~ The
+vtr s12 ~ Not for choosing the best one. Say ~ Say
+vtt s03 ~ In four ways. ~ There are four ways.
+vtt s04 ~ Yes, because each one is a switch. ~ Think of each one as a switch.
+vtt s06 ~ Only a few lines. ~ Here are the main lines.
+vtt s08 ~ It can. | When ~ When
+vtt s10 ~ Yes. | A ~ A
+vv3 s06 ~ They can, with shorter numbers. | A ~ A
+vv3 s10 ~ It still is, when the model answers people. ~ Now think of the model answering people.
+vvl s04 ~ Older systems did, because nobody ~ Nobody ~ So each request got ~ So in older systems, each request got
+vvl s07 ~ Yes, if you cut ~ Cut
+vvl s11 ~ It does, if their requests begin with the same text. Take ~ Take
+vvl s16 ~ Not always, because in ~ In
+vzr s08 ~ For the work itself. Cards ~ Cards
+vzr s11 ~ No, because the ~ The
+vzr s12 ~ Yes, it was ~ ZeRO was
+ig s02 ~ Not by itself, the authors say. A ~ A
+ig s03 ~ With the help of people, in three steps. ~ People help, in three steps.
+ig s05 ~ That's step two, where the ~ In step two, the
+ig s06 ~ Because every ~ Every
+ig s09 ~ Not blindly, because the ~ The
+ig s13 ~ In one important way, yes. Sometimes ~ Sometimes
+ig s15 ~ No, because it learned ~ InstructGPT learned
+gdn1 s04 ~ Not when the topic ~ Say the topic
+gdn1 s09 ~ Yes, because the ~ The
+gdn1 s10b ~ Almost, but two ~ Two
+gdn1 s11 ~ Not always, because the ~ The
+gdn1 s11c ~ Yes, and it's almost the same. Gated DeltaNet H2 just ~ Gated DeltaNet H2 is almost the same. It just
+gdn1 s13 ~ That's harder, because the ~ This time, the
+gdn1 s14 ~ Hardly, as this chart shows. A ~ Look at this chart. A
+gdn1 s15 ~ Yes, because each ~ Each
+halt s04 ~ Not yet, because the ~ The
+halt s05 ~ No, it's not just one model. The ~ The
+halt s09 ~ For a single word, yes. But a ~ A
+llm1 s03 ~ Only from public sources. ~ The team uses only public sources.
+llm1 s04 ~ Yes, but they're cleaned first. ~ First, the texts are cleaned.
+llm1 s14 ~ No, on ~ On
+llm1 s15 ~ Partly, after the ~ The
+mamba1 s04 ~ That's what Mamba does: each ~ In Mamba, each
+mamba1 s09b ~ There is one, and it's called ~ This way is called
+mamba1 s16 ~ No, quite the opposite. A ~ A
+math/v1 s03 ~ With the dot product. Put ~ Put ~ That's the score. ~ That's the score, and the rule is called the dot product.
+math/v1 s05 ~ No, the length counts too. Make ~ Make
+math/v10 s06 ~ Not for learning, because with ~ With
+math/v10 s08 ~ Not when a model writes. ~ Think of a model that writes.
+math/v11 s04 ~ Not if each head works with less. For ~ For
+math/v11 s05 ~ Nobody does, and the ~ The
+math/v12 s03 ~ Yes: with the ~ Think of the
+math/v13 s02 ~ No, because when ~ When
+math/v16 s04 ~ No, there's a second part. First ~ First
+math/v16 s05 ~ It does, so let's ~ Let's
+math/v17 s03 ~ Yes, if you let ~ Now let
+math/v17 s04 ~ On two things, and one ~ There are two things to pay for. One
+math/v17 s05 ~ Not always, because you ~ You
+math/v2 s04 ~ Not yet, because both ~ Both
+math/v24 s02 ~ Yes, and now ~ Now
+math/v24 s05 ~ Not really, because guests ~ Guests
+math/v26 s04 ~ It can, and the method ~ This method
+math/v29 s04 ~ Yes, if they start from the same situation. ~ You need tries with the same situation.
+math/v3 s03 ~ With a rule called ~ The rule for this is called
+math/v3 s04 ~ Not yet, so here's ~ Here's
+math/v30 s03 ~ It doesn't, so take ~ Take
+math/v30 s05 ~ No, because a ~ A
+math/v5 s04 ~ Not quite, and you can see why on this hill ~ Here's the hill
+math/v5 s05 ~ Often not, because a ~ A
+math/v5 s07 ~ Yes, the Transformer, for example. ~ Take the Transformer.
+ved s05 ~ Yes, by guessing ahead. The ~ The
+vmg1 s05 ~ It does, and here's how. A ~ A
+vmg1 s08 ~ In each layer, twice ~ In each layer, they talk twice
+vmg1 s09 ~ Not very, as this code from the paper shows. ~ Here's the code from the paper.
+vmg1 s10 ~ A little, as these bars show. Each ~ Each
+vmg1 s12 ~ Not by itself, as the model BERT shows. ~ Take the model BERT.
+vmu s04 ~ Not right away, because its lead didn't last. At ~ At
+vmu s12 ~ Not always, as another test showed. They ~ In another test, they
+vrl s06 ~ With a method called ~ The method is called
+vrl s07 ~ Yes, but there's a catch. After ~ After
+vrl s10 ~ For each answer ~ You ask, for each answer
+vrl s17 ~ Often less and less. At ~ At
+vrl s19 ~ Not yet, because GRPO ~ GRPO
+vrl s25 ~ With parts you already know. ~ You already know the parts.
+vsw s05 ~ Yes, with a ~ There's a
+vsw s05b ~ No, it's only three steps. ~ It takes three steps.
+vsw s07 ~ Not always, because large ~ Large
+vsw s08 ~ They do, as this chart shows. ~ Look at this chart.
+vsw s09 ~ Yes, the ~ The
+vsw s10 ~ On most of them. After ~ After
+vsw s11 ~ It is, so the ~ The
+vsw s12 ~ No, the ~ The
+vsw s13 ~ Too large for one machine. Usually ~ Usually
+vsw s15 ~ Right, because on ~ On
+v17 s14 ~ The price is space. For ~ For ~ just to fit. ~ just to fit. So the price is space.

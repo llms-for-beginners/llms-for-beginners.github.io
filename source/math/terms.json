@@ -1,0 +1,3486 @@
+{
+ "dot": {
+  "name": "Dot product",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 15,
+    "section": "3.2.1 Scaled Dot-Product Attention",
+    "url": "https://arxiv.org/html/1706.03762#S3.SS2.SSS1"
+   },
+   {
+    "key": "t1",
+    "paper": "Transformers are RNNs",
+    "year": "2020",
+    "count": 5,
+    "section": "Abstract",
+    "url": "https://arxiv.org/abs/2006.16236"
+   },
+   {
+    "key": "t2",
+    "paper": "Fast weight programmers",
+    "year": "2021",
+    "count": 6,
+    "section": "5.4 Parameter-free projection",
+    "url": "https://arxiv.org/html/2102.11174#S5.SS4"
+   },
+   {
+    "key": "t5",
+    "paper": "DeltaNet in parallel",
+    "year": "2024",
+    "count": 3,
+    "section": "2.1 Linear Transformer",
+    "url": "https://arxiv.org/html/2406.06484#S2.SS1"
+   }
+  ]
+ },
+ "matmul": {
+  "name": "Matrix multiply",
+  "uses": [
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 3,
+    "section": "3 Model Parallel Transformers",
+    "url": "https://arxiv.org/html/1909.08053#S3"
+   },
+   {
+    "key": "m21",
+    "paper": "Megatron-LM on clusters",
+    "year": "2021",
+    "count": 10,
+    "section": "2.3 Tensor Model Parallelism",
+    "url": "https://arxiv.org/html/2104.04473#S2.SS3"
+   },
+   {
+    "key": "muon",
+    "paper": "Muon at scale",
+    "year": "2025",
+    "count": 32,
+    "section": "3.4 Dynamics of Singular Spectrum",
+    "url": "https://arxiv.org/html/2502.16982#S3.SS4"
+   },
+   {
+    "key": "t4",
+    "paper": "Mamba-2",
+    "year": "2024",
+    "count": 67,
+    "section": "6 A Hardware-Efficient Algorithm",
+    "url": "https://arxiv.org/html/2405.21060#S6"
+   },
+   {
+    "key": "vllm",
+    "paper": "vLLM",
+    "year": "2023",
+    "count": 4,
+    "section": "4.6 Distributed Execution",
+    "url": "https://arxiv.org/html/2309.06180#S4.SS6"
+   }
+  ]
+ },
+ "activation": {
+  "name": "Activation curves and the feed-forward block",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 6,
+    "section": "3.3 Position-wise Feed-Forward Networks",
+    "url": "https://arxiv.org/html/1706.03762#S3.SS3"
+   },
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 5,
+    "section": "2.2 SwiGLU activation function",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS2.SSS0.Px2"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 14,
+    "section": "3 Model Parallel Transformers",
+    "url": "https://arxiv.org/html/1909.08053#S3"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 19,
+    "section": "2.3.2 Sigmoid Tanh Unit GLU",
+    "url": "https://arxiv.org/html/2607.24653#S2.SS3.SSS2"
+   },
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 8,
+    "section": "2.4 Improved Training Techniques",
+    "url": "https://arxiv.org/html/2101.03961#S2.SS4"
+   }
+  ]
+ },
+ "softmax": {
+  "name": "Softmax",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 7,
+    "section": "3.4 Embeddings and Softmax",
+    "url": "https://arxiv.org/html/1706.03762#S3.SS4"
+   },
+   {
+    "key": "t1",
+    "paper": "Transformers are RNNs",
+    "year": "2020",
+    "count": 62,
+    "section": "2.3 Linearized softmax",
+    "url": "https://arxiv.org/html/2006.16236#S2.SS3"
+   },
+   {
+    "key": "t2",
+    "paper": "Fast weight programmers",
+    "year": "2021",
+    "count": 21,
+    "section": "3.1 Self-Attention Without Softmax",
+    "url": "https://arxiv.org/html/2102.11174#S3.SS1"
+   },
+   {
+    "key": "moe",
+    "paper": "The first at scale",
+    "year": "2017",
+    "count": 16,
+    "section": "2.1 Softmax Gating",
+    "url": "https://arxiv.org/html/1701.06538#S2.SS1.SSS0.Px1"
+   },
+   {
+    "key": "t4",
+    "paper": "Mamba-2",
+    "year": "2024",
+    "count": 28,
+    "section": "7.3 Approximations to Softmax Attention",
+    "url": "https://arxiv.org/html/2405.21060#S7.SS3.SSS0.Px1"
+   }
+  ]
+ },
+ "crossent": {
+  "name": "Cross-entropy (log loss)",
+  "uses": [
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 6,
+    "section": "3 Model Parallel Transformers",
+    "url": "https://arxiv.org/html/1909.08053#S3"
+   },
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 5,
+    "section": "3.1 LoopLM Architecture",
+    "url": "https://arxiv.org/html/2510.25741v4#S3.SS1"
+   },
+   {
+    "key": "rlp",
+    "paper": "RLP",
+    "year": "2025",
+    "count": 13,
+    "section": "8.1 Proofs",
+    "url": "https://arxiv.org/html/2510.01265#S8.SS1"
+   },
+   {
+    "key": "dpo",
+    "paper": "DPO",
+    "year": "2023",
+    "count": 4,
+    "section": "1 Introduction",
+    "url": "https://arxiv.org/html/2305.18290#S1"
+   },
+   {
+    "key": "clu",
+    "paper": "Cluster-optimal experts",
+    "year": "2026",
+    "count": 6,
+    "section": "5.4 Vocabulary-stage imbalance",
+    "url": "https://arxiv.org/html/2608.10605#S5.SS4.SSS0.Px3"
+   }
+  ]
+ },
+ "perplexity": {
+  "name": "Perplexity",
+  "uses": [
+   {
+    "key": "moe",
+    "paper": "The first at scale",
+    "year": "2017",
+    "count": 30,
+    "section": "5.1 Low Computation, Varied Capacity",
+    "url": "https://arxiv.org/html/1701.06538#S5.SS1.SSS0.Px4"
+   },
+   {
+    "key": "gptq",
+    "paper": "GPTQ",
+    "year": "2022",
+    "count": 21,
+    "section": "5 Language Generation",
+    "url": "https://arxiv.org/html/2210.17323#S5.SS0.SSS0.Px6"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 15,
+    "section": "5.2 Language Modeling Results",
+    "url": "https://arxiv.org/html/1909.08053#S5.SS2"
+   },
+   {
+    "key": "awq",
+    "paper": "AWQ",
+    "year": "2023",
+    "count": 19,
+    "section": "5.2 Quantization of multi-modal models",
+    "url": "https://arxiv.org/html/2306.00978#S5.SS2.SSS0.Px4"
+   },
+   {
+    "key": "t3",
+    "paper": "Mamba",
+    "year": "2023",
+    "count": 12,
+    "section": "4.6.2 Selective SSM",
+    "url": "https://arxiv.org/html/2312.00752#S4.SS6.SSS2"
+   }
+  ]
+ },
+ "logits": {
+  "name": "Logits",
+  "uses": [
+   {
+    "key": "muon",
+    "paper": "Muon at scale",
+    "year": "2025",
+    "count": 11,
+    "section": "D Max Attention Logit",
+    "url": "https://arxiv.org/html/2502.16982#A4.SS0.SSS0.Px2"
+   },
+   {
+    "key": "clu",
+    "paper": "Cluster-optimal experts",
+    "year": "2026",
+    "count": 11,
+    "section": "5.3 Microbenchmarks",
+    "url": "https://arxiv.org/html/2608.10605#S5.SS3"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 3,
+    "section": "3 Model Parallel Transformers",
+    "url": "https://arxiv.org/html/1909.08053#S3"
+   },
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 4,
+    "section": "4.5 Reinforcement Learning Attempts",
+    "url": "https://arxiv.org/html/2510.25741v4#S4.SS5"
+   }
+  ]
+ },
+ "backprop": {
+  "name": "Backpropagation",
+  "uses": [
+   {
+    "key": "moe",
+    "paper": "The first at scale",
+    "year": "2017",
+    "count": 6,
+    "section": "2.1 Training the Gating Network",
+    "url": "https://arxiv.org/html/1701.06538#S2.SS1.SSS0.Px3"
+   },
+   {
+    "key": "m21",
+    "paper": "Megatron-LM on clusters",
+    "year": "2021",
+    "count": 21,
+    "section": "2.2.1 Default Schedule",
+    "url": "https://arxiv.org/html/2104.04473#S2.SS2.SSS1"
+   },
+   {
+    "key": "lt",
+    "paper": "Looped Transformers",
+    "year": "2026",
+    "count": 11,
+    "section": "4.4 Gradient Propagation",
+    "url": "https://arxiv.org/html/2611.35712#S4.SS4"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 6,
+    "section": "3 Model Parallel Transformers",
+    "url": "https://arxiv.org/html/1909.08053#S3"
+   },
+   {
+    "key": "tt",
+    "paper": "TorchTitan",
+    "year": "2024",
+    "count": 5,
+    "section": "2.2.1 Compute-memory trade-offs",
+    "url": "https://arxiv.org/html/2410.06511#S2.SS2.SSS1"
+   },
+   {
+    "key": "ltitan",
+    "paper": "LoopTitan",
+    "year": "2026",
+    "count": 6,
+    "section": "C.2 The equivalence",
+    "url": "https://arxiv.org/html/2611.34821#A3.SS2"
+   }
+  ]
+ },
+ "gradient": {
+  "name": "Gradient",
+  "uses": [
+   {
+    "key": "t1",
+    "paper": "Transformers are RNNs",
+    "year": "2020",
+    "count": 20,
+    "section": "3.3.1 Gradient Computation",
+    "url": "https://arxiv.org/html/2006.16236#S3.SS3.SSS1"
+   },
+   {
+    "key": "zero",
+    "paper": "ZeRO",
+    "year": "2019",
+    "count": 45,
+    "section": "5.2 Gradient Partitioning",
+    "url": "https://arxiv.org/html/1910.02054#S5.SS2"
+   },
+   {
+    "key": "lt",
+    "paper": "Looped Transformers",
+    "year": "2026",
+    "count": 43,
+    "section": "4.4 Gradient Propagation",
+    "url": "https://arxiv.org/html/2611.35712#S4.SS4"
+   },
+   {
+    "key": "grpo",
+    "paper": "GRPO (DeepSeekMath)",
+    "year": "2024",
+    "count": 23,
+    "section": "5.2.1 Gradient Coefficient",
+    "url": "https://arxiv.org/html/2402.03300#S5.SS2.SSS1.Px2"
+   },
+   {
+    "key": "dpo",
+    "paper": "DPO",
+    "year": "2023",
+    "count": 8,
+    "section": "A.4 Deriving the Gradient of the DPO Objective",
+    "url": "https://arxiv.org/html/2305.18290#A1.SS4"
+   }
+  ]
+ },
+ "sgd": {
+  "name": "Gradient descent",
+  "uses": [
+   {
+    "key": "t7",
+    "paper": "Kimi Linear",
+    "year": "2025",
+    "count": 5,
+    "section": "2.2 DeltaNet as Online Gradient Descent",
+    "url": "https://arxiv.org/html/2510.26692#S2.SS2.SSS0.Px2"
+   },
+   {
+    "key": "t6",
+    "paper": "Gated Delta Networks",
+    "year": "2024",
+    "count": 5,
+    "section": "3.1 Gated Delta Rule",
+    "url": "https://arxiv.org/html/2412.06464#S3.SS1"
+   },
+   {
+    "key": "t5",
+    "paper": "DeltaNet in parallel",
+    "year": "2024",
+    "count": 2,
+    "section": "2.2 DeltaNet",
+    "url": "https://arxiv.org/html/2406.06484#S2.SS2"
+   },
+   {
+    "key": "wsp",
+    "paper": "Looped weight-space programming",
+    "year": "2026",
+    "count": 26,
+    "section": "4 Can Gradient Descent Find These Weights?",
+    "url": "https://arxiv.org/html/2612.41432#S4"
+   },
+   {
+    "key": "lt",
+    "paper": "Looped Transformers",
+    "year": "2026",
+    "count": 5,
+    "section": "D.2 Gradient descent in the forward pass",
+    "url": "https://arxiv.org/html/2611.35712#A4.SS2.SSS0.Px1"
+   }
+  ]
+ },
+ "adam": {
+  "name": "Adam",
+  "uses": [
+   {
+    "key": "muon",
+    "paper": "Muon at scale",
+    "year": "2025",
+    "count": 80,
+    "section": "2.2 Matching update RMS of AdamW",
+    "url": "https://arxiv.org/html/2502.16982#S2.SS2.SSS0.Px3"
+   },
+   {
+    "key": "zero",
+    "paper": "ZeRO",
+    "year": "2019",
+    "count": 9,
+    "section": "3.1 Optimizer States",
+    "url": "https://arxiv.org/html/1910.02054#S3.SS1"
+   },
+   {
+    "key": "ltitan",
+    "paper": "LoopTitan",
+    "year": "2026",
+    "count": 215,
+    "section": "4 Residual scaling",
+    "url": "https://arxiv.org/html/2611.34821#S4"
+   },
+   {
+    "key": "cmp",
+    "paper": "Qwen models",
+    "year": "2026",
+    "count": 13,
+    "section": "3.1 Which Parameters Use Muon",
+    "url": "https://arxiv.org/html/2608.30320#S3.SS1.SSS0.Px3"
+   },
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 1,
+    "section": "2.3 Optimizer",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS3"
+   }
+  ]
+ },
+ "muon": {
+  "name": "Muon",
+  "uses": [
+   {
+    "key": "muon",
+    "paper": "Muon at scale",
+    "year": "2025",
+    "count": 135,
+    "section": "3.2 Scaling Law of Muon",
+    "url": "https://arxiv.org/html/2502.16982#S3.SS2"
+   },
+   {
+    "key": "ltitan",
+    "paper": "LoopTitan",
+    "year": "2026",
+    "count": 225,
+    "section": "3 Revisit at matched budget",
+    "url": "https://arxiv.org/html/2611.34821#S3"
+   },
+   {
+    "key": "cmp",
+    "paper": "Qwen models",
+    "year": "2026",
+    "count": 27,
+    "section": "3.1 Which Parameters Use Muon",
+    "url": "https://arxiv.org/html/2608.30320#S3.SS1.SSS0.Px3"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 6,
+    "section": "2.5 Per-Head Muon",
+    "url": "https://arxiv.org/html/2607.24653#S2.SS5"
+   }
+  ]
+ },
+ "lr": {
+  "name": "Learning rate",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 3,
+    "section": "5.3 Optimizer",
+    "url": "https://arxiv.org/html/1706.03762#S5.SS3"
+   },
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 6,
+    "section": "2.3 Optimizer",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS3"
+   },
+   {
+    "key": "cmp",
+    "paper": "Qwen models",
+    "year": "2026",
+    "count": 49,
+    "section": "3.2 Learning Rate at a Larger Model Scale",
+    "url": "https://arxiv.org/html/2608.30320#S3.SS2.SSS0.Px4"
+   },
+   {
+    "key": "t2",
+    "paper": "Fast weight programmers",
+    "year": "2021",
+    "count": 6,
+    "section": "4.2 Improving the Programming Instruction",
+    "url": "https://arxiv.org/html/2102.11174#S4.SS2"
+   },
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 22,
+    "section": "4.3 Learning Rate Considerations",
+    "url": "https://arxiv.org/html/2510.25741v4#S4.SS3.SSS0.Px5"
+   }
+  ]
+ },
+ "vanish": {
+  "name": "Vanishing and exploding signals",
+  "uses": [
+   {
+    "key": "t3",
+    "paper": "Mamba",
+    "year": "2023",
+    "count": 2,
+    "section": "B.3 Relationship to RNNs",
+    "url": "https://arxiv.org/html/2312.00752#A2.SS3"
+   },
+   {
+    "key": "lt",
+    "paper": "Looped Transformers",
+    "year": "2026",
+    "count": 2,
+    "section": "B.3 Gradient Truncation",
+    "url": "https://arxiv.org/html/2611.35712#A2.SS3"
+   }
+  ]
+ },
+ "warmup": {
+  "name": "Warm-up",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 3,
+    "section": "5.3 Optimizer",
+    "url": "https://arxiv.org/html/1706.03762#S5.SS3"
+   },
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 1,
+    "section": "2.3 Optimizer",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS3"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 1,
+    "section": "4.2 Training Optimization",
+    "url": "https://arxiv.org/html/1909.08053#S4.SS2"
+   },
+   {
+    "key": "olmo",
+    "paper": "Olmo 3",
+    "year": "2025",
+    "count": 6,
+    "section": "3.2 Architecture",
+    "url": "https://arxiv.org/html/2512.13961#S3.SS2.SSS0.Px1"
+   },
+   {
+    "key": "loopie",
+    "paper": "Loopie",
+    "year": "2026",
+    "count": 9,
+    "section": "3.3 Learning Schedule",
+    "url": "https://arxiv.org/html/2607.16051#S3.SS3"
+   }
+  ]
+ },
+ "cosine": {
+  "name": "Cosine decay",
+  "uses": [
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 1,
+    "section": "2.3 Optimizer",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS3"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 6,
+    "section": "3.2 Scaling Law",
+    "url": "https://arxiv.org/html/2607.24653#S3.SS2"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 1,
+    "section": "4.2 Training Optimization",
+    "url": "https://arxiv.org/html/1909.08053#S4.SS2"
+   },
+   {
+    "key": "olmo",
+    "paper": "Olmo 3",
+    "year": "2025",
+    "count": 4,
+    "section": "3.2 Architecture",
+    "url": "https://arxiv.org/html/2512.13961#S3.SS2.SSS0.Px1"
+   },
+   {
+    "key": "t5",
+    "paper": "DeltaNet in parallel",
+    "year": "2024",
+    "count": 1,
+    "section": "A.1 Hyperparameters",
+    "url": "https://arxiv.org/html/2406.06484#A1.SS1"
+   }
+  ]
+ },
+ "wdecay": {
+  "name": "Weight decay (AdamW)",
+  "uses": [
+   {
+    "key": "muon",
+    "paper": "Muon at scale",
+    "year": "2025",
+    "count": 18,
+    "section": "2.2 Weight Decay",
+    "url": "https://arxiv.org/html/2502.16982#S2.SS2.SSS0.Px1"
+   },
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 1,
+    "section": "2.3 Optimizer",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS3"
+   },
+   {
+    "key": "t7",
+    "paper": "Kimi Linear",
+    "year": "2025",
+    "count": 2,
+    "section": "2.2 Gated DeltaNet as Weight Decay",
+    "url": "https://arxiv.org/html/2510.26692#S2.SS2.SSS0.Px3"
+   },
+   {
+    "key": "ltitan",
+    "paper": "LoopTitan",
+    "year": "2026",
+    "count": 12,
+    "section": "C.2 The equivalence",
+    "url": "https://arxiv.org/html/2611.34821#A3.SS2"
+   }
+  ]
+ },
+ "clip": {
+  "name": "Gradient clipping",
+  "uses": [
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 1,
+    "section": "2.3 Optimizer",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS3"
+   },
+   {
+    "key": "ds",
+    "paper": "DeepSeekMoE",
+    "year": "2024",
+    "count": 3,
+    "section": "4.1.3 Training Settings",
+    "url": "https://arxiv.org/html/2401.06066#S4.SS1.SSS3.Px2"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 1,
+    "section": "4.2 Training Optimization",
+    "url": "https://arxiv.org/html/1909.08053#S4.SS2"
+   },
+   {
+    "key": "cmp",
+    "paper": "Qwen models",
+    "year": "2026",
+    "count": 17,
+    "section": "3.2 Batch-Size Warmup Is No Longer Necessary",
+    "url": "https://arxiv.org/html/2608.30320#S3.SS2.SSS0.Px3"
+   }
+  ]
+ },
+ "batch": {
+  "name": "Batches and SGD",
+  "uses": [
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 12,
+    "section": "4.3 Batch Size Scaling",
+    "url": "https://arxiv.org/html/2510.25741v4#S4.SS3.SSS0.Px2"
+   },
+   {
+    "key": "cmp",
+    "paper": "Qwen models",
+    "year": "2026",
+    "count": 31,
+    "section": "3.2 Batch-Size Warmup Is No Longer Necessary",
+    "url": "https://arxiv.org/html/2608.30320#S3.SS2.SSS0.Px3"
+   },
+   {
+    "key": "t1",
+    "paper": "Transformers are RNNs",
+    "year": "2020",
+    "count": 9,
+    "section": "C.2 Equalizing the batch size",
+    "url": "https://arxiv.org/html/2006.16236#A3.SS2"
+   },
+   {
+    "key": "loopie",
+    "paper": "Loopie",
+    "year": "2026",
+    "count": 24,
+    "section": "2.4 Microbatch efficiency",
+    "url": "https://arxiv.org/html/2607.16051#S2.SS4.SSS0.Px1"
+   }
+  ]
+ },
+ "residual": {
+  "name": "Residual connection",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 5,
+    "section": "3.1 Encoder",
+    "url": "https://arxiv.org/html/1706.03762#S3.SS1.SSS0.Px1"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 16,
+    "section": "2.2 Attention Residuals",
+    "url": "https://arxiv.org/html/2607.24653#S2.SS2"
+   },
+   {
+    "key": "cmp",
+    "paper": "Qwen models",
+    "year": "2026",
+    "count": 51,
+    "section": "2.2 Gated Residual",
+    "url": "https://arxiv.org/html/2608.30320#S2.SS2.SSS0.Px5"
+   },
+   {
+    "key": "ltitan",
+    "paper": "LoopTitan",
+    "year": "2026",
+    "count": 118,
+    "section": "4 Residual scaling",
+    "url": "https://arxiv.org/html/2611.34821#S4"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 7,
+    "section": "3 Model Parallel Transformers",
+    "url": "https://arxiv.org/html/1909.08053#S3"
+   },
+   {
+    "key": "ut",
+    "paper": "Universal Transformers",
+    "year": "2018",
+    "count": 3,
+    "section": "2.1 The Universal Transformer",
+    "url": "https://arxiv.org/html/1807.03819#S2.SS1"
+   }
+  ]
+ },
+ "norm": {
+  "name": "Normalization",
+  "uses": [
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 4,
+    "section": "2.2 Pre-normalization",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS2.SSS0.Px1"
+   },
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 3,
+    "section": "3.1 Encoder",
+    "url": "https://arxiv.org/html/1706.03762#S3.SS1.SSS0.Px1"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 9,
+    "section": "2.2 Transformer Language Models",
+    "url": "https://arxiv.org/html/1909.08053#S2.SS2"
+   },
+   {
+    "key": "t5",
+    "paper": "DeltaNet in parallel",
+    "year": "2024",
+    "count": 9,
+    "section": "3.3 Feature map and normalization",
+    "url": "https://arxiv.org/html/2406.06484#S3.SS3.SSS0.Px1"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 14,
+    "section": "2.3.1 Normalized LatentMoE",
+    "url": "https://arxiv.org/html/2607.24653#S2.SS3.SSS1"
+   }
+  ]
+ },
+ "token": {
+  "name": "Tokens",
+  "uses": [
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 5,
+    "section": "2.1 Tokenizer",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS1.SSS0.Px8"
+   },
+   {
+    "key": "olmo",
+    "paper": "Olmo 3",
+    "year": "2025",
+    "count": 6,
+    "section": "3.2 Tokenizer",
+    "url": "https://arxiv.org/html/2512.13961#S3.SS2.SSS0.Px3"
+   },
+   {
+    "key": "ds",
+    "paper": "DeepSeekMoE",
+    "year": "2024",
+    "count": 14,
+    "section": "4.1.1 Training Data and Tokenization",
+    "url": "https://arxiv.org/html/2401.06066#S4.SS1.SSS1"
+   },
+   {
+    "key": "t10",
+    "paper": "Conditional memory (Engram)",
+    "year": "2026",
+    "count": 13,
+    "section": "2.2 Tokenizer Compression",
+    "url": "https://arxiv.org/html/2601.07372#S2.SS2.SSS0.Px1"
+   },
+   {
+    "key": "sgl",
+    "paper": "SGLang",
+    "year": "2023",
+    "count": 8,
+    "section": "B.2 Tokenization Artifacts",
+    "url": "https://arxiv.org/html/2312.07104#A2.SS2"
+   }
+  ]
+ },
+ "embedding": {
+  "name": "Embeddings",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 12,
+    "section": "3.4 Embeddings and Softmax",
+    "url": "https://arxiv.org/html/1706.03762#S3.SS4"
+   },
+   {
+    "key": "t10",
+    "paper": "Conditional memory (Engram)",
+    "year": "2026",
+    "count": 49,
+    "section": "7 N-gram Modeling and Embedding Scaling",
+    "url": "https://arxiv.org/html/2601.07372#S7.SS0.SSS0.Px1"
+   },
+   {
+    "key": "cmp",
+    "paper": "Qwen models",
+    "year": "2026",
+    "count": 34,
+    "section": "2.3.1 Placement of the N-gram Embedding",
+    "url": "https://arxiv.org/html/2608.30320#S2.SS3.SSS1"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 11,
+    "section": "3 Model Parallel Transformers",
+    "url": "https://arxiv.org/html/1909.08053#S3"
+   },
+   {
+    "key": "moe",
+    "paper": "The first at scale",
+    "year": "2017",
+    "count": 7,
+    "section": "1.1 Conditional Computation",
+    "url": "https://arxiv.org/html/1701.06538#S1.SS1"
+   }
+  ]
+ },
+ "attention": {
+  "name": "Self-attention",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 34,
+    "section": "4 Why Self-Attention",
+    "url": "https://arxiv.org/html/1706.03762#S4"
+   },
+   {
+    "key": "t1",
+    "paper": "Transformers are RNNs",
+    "year": "2020",
+    "count": 16,
+    "section": "2.2 Understanding Self-Attention",
+    "url": "https://arxiv.org/html/2006.16236#S2.SS2"
+   },
+   {
+    "key": "t2",
+    "paper": "Fast weight programmers",
+    "year": "2021",
+    "count": 9,
+    "section": "3.1 Self-Attention Without Softmax",
+    "url": "https://arxiv.org/html/2102.11174#S3.SS1"
+   },
+   {
+    "key": "vllm",
+    "paper": "vLLM",
+    "year": "2023",
+    "count": 5,
+    "section": "2.1 Transformer-Based Large Language Models",
+    "url": "https://arxiv.org/html/2309.06180#S2.SS1"
+   },
+   {
+    "key": "t4",
+    "paper": "Mamba-2",
+    "year": "2024",
+    "count": 7,
+    "section": "4.1.2 Self-Attention",
+    "url": "https://arxiv.org/html/2405.21060#S4.SS1.SSS2"
+   }
+  ]
+ },
+ "qkv": {
+  "name": "Query, key, value",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 11,
+    "section": "3.2 Attention",
+    "url": "https://arxiv.org/html/1706.03762#S3.SS2"
+   },
+   {
+    "key": "t5",
+    "paper": "DeltaNet in parallel",
+    "year": "2024",
+    "count": 8,
+    "section": "2.1 Linear Transformer",
+    "url": "https://arxiv.org/html/2406.06484#S2.SS1"
+   },
+   {
+    "key": "vllm",
+    "paper": "vLLM",
+    "year": "2023",
+    "count": 4,
+    "section": "2.1 Transformer-Based Large Language Models",
+    "url": "https://arxiv.org/html/2309.06180#S2.SS1"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 9,
+    "section": "2.1.1 Kimi Delta Attention",
+    "url": "https://arxiv.org/html/2607.24653#S2.SS1.SSS1"
+   },
+   {
+    "key": "ut",
+    "paper": "Universal Transformers",
+    "year": "2018",
+    "count": 3,
+    "section": "2.1 The Universal Transformer",
+    "url": "https://arxiv.org/html/1807.03819#S2.SS1"
+   }
+  ]
+ },
+ "scale": {
+  "name": "Dividing by the square root of d",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 11,
+    "section": "3.2.1 Scaled Dot-Product Attention",
+    "url": "https://arxiv.org/html/1706.03762#S3.SS2.SSS1"
+   },
+   {
+    "key": "ut",
+    "paper": "Universal Transformers",
+    "year": "2018",
+    "count": 2,
+    "section": "2.1 The Universal Transformer",
+    "url": "https://arxiv.org/html/1807.03819#S2.SS1"
+   },
+   {
+    "key": "vllm",
+    "paper": "vLLM",
+    "year": "2023",
+    "count": 4,
+    "section": "2.1 Transformer-Based Large Language Models",
+    "url": "https://arxiv.org/html/2309.06180#S2.SS1"
+   },
+   {
+    "key": "t1",
+    "paper": "Transformers are RNNs",
+    "year": "2020",
+    "count": 2,
+    "section": "3.1 Transformers",
+    "url": "https://arxiv.org/html/2006.16236#S3.SS1"
+   }
+  ]
+ },
+ "multihead": {
+  "name": "Many heads",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 10,
+    "section": "3.2.2 Multi-Head Attention",
+    "url": "https://arxiv.org/html/1706.03762#S3.SS2.SSS2"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 3,
+    "section": "2.2 Transformer Language Models",
+    "url": "https://arxiv.org/html/1909.08053#S2.SS2"
+   },
+   {
+    "key": "t4",
+    "paper": "Mamba-2",
+    "year": "2024",
+    "count": 23,
+    "section": "7.2 Multihead Patterns",
+    "url": "https://arxiv.org/html/2405.21060#S7.SS2"
+   },
+   {
+    "key": "ut",
+    "paper": "Universal Transformers",
+    "year": "2018",
+    "count": 5,
+    "section": "2.1 The Universal Transformer",
+    "url": "https://arxiv.org/html/1807.03819#S2.SS1"
+   }
+  ]
+ },
+ "rope": {
+  "name": "Positions and rotary",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 10,
+    "section": "3.5 Positional Encoding",
+    "url": "https://arxiv.org/html/1706.03762#S3.SS5"
+   },
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 5,
+    "section": "2.2 Rotary Embeddings",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS2.SSS0.Px3"
+   },
+   {
+    "key": "t7",
+    "paper": "Kimi Linear",
+    "year": "2025",
+    "count": 32,
+    "section": "6.1 Kimi Delta Attention as learnable position",
+    "url": "https://arxiv.org/html/2510.26692#S6.SS1"
+   },
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 7,
+    "section": "4.1 Transformer Architecture",
+    "url": "https://arxiv.org/html/2510.25741v4#S4.SS1"
+   },
+   {
+    "key": "olmo",
+    "paper": "Olmo 3",
+    "year": "2025",
+    "count": 9,
+    "section": "3.6.4 RoPE extension",
+    "url": "https://arxiv.org/html/2512.13961#S3.SS6.SSS4.Px1"
+   }
+  ]
+ },
+ "causal": {
+  "name": "Causal mask",
+  "uses": [
+   {
+    "key": "t1",
+    "paper": "Transformers are RNNs",
+    "year": "2020",
+    "count": 36,
+    "section": "3.3 Causal Masking",
+    "url": "https://arxiv.org/html/2006.16236#S3.SS3"
+   },
+   {
+    "key": "t4",
+    "paper": "Mamba-2",
+    "year": "2024",
+    "count": 32,
+    "section": "C.2 Autoregressive Masked Attention",
+    "url": "https://arxiv.org/html/2405.21060#A3.SS2"
+   },
+   {
+    "key": "vllm",
+    "paper": "vLLM",
+    "year": "2023",
+    "count": 7,
+    "section": "2.2 LLM Service and Autoregressive Generation",
+    "url": "https://arxiv.org/html/2309.06180#S2.SS2"
+   }
+  ]
+ },
+ "kvcache": {
+  "name": "KV cache",
+  "uses": [
+   {
+    "key": "vllm",
+    "paper": "vLLM",
+    "year": "2023",
+    "count": 94,
+    "section": "4.2 KV Cache Manager",
+    "url": "https://arxiv.org/html/2309.06180#S4.SS2"
+   },
+   {
+    "key": "sgl",
+    "paper": "SGLang",
+    "year": "2023",
+    "count": 53,
+    "section": "3 Efficient KV Cache Reuse",
+    "url": "https://arxiv.org/html/2312.07104#S3"
+   },
+   {
+    "key": "v3",
+    "paper": "Insights from DeepSeek-V3",
+    "year": "2025",
+    "count": 16,
+    "section": "2.1.2 Reducing KV Cache with MLA",
+    "url": "https://arxiv.org/html/2505.09343#S2.SS1.SSS2"
+   },
+   {
+    "key": "t9",
+    "paper": "What attention recalls",
+    "year": "2026",
+    "count": 19,
+    "section": "Abstract",
+    "url": "https://arxiv.org/abs/2609.04434"
+   },
+   {
+    "key": "t7",
+    "paper": "Kimi Linear",
+    "year": "2025",
+    "count": 6,
+    "section": "Abstract",
+    "url": "https://arxiv.org/abs/2510.26692"
+   },
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 12,
+    "section": "5.4.2 KV Cache Sharing",
+    "url": "https://arxiv.org/html/2510.25741v4#S5.SS4.SSS2"
+   }
+  ]
+ },
+ "linattn": {
+  "name": "Linear attention",
+  "uses": [
+   {
+    "key": "t1",
+    "paper": "Transformers are RNNs",
+    "year": "2020",
+    "count": 37,
+    "section": "3 Linear Transformers",
+    "url": "https://arxiv.org/html/2006.16236#S3"
+   },
+   {
+    "key": "t2",
+    "paper": "Fast weight programmers",
+    "year": "2021",
+    "count": 40,
+    "section": "4 Analysing and Improving Linear Transformers",
+    "url": "https://arxiv.org/html/2102.11174#S4"
+   },
+   {
+    "key": "t5",
+    "paper": "DeltaNet in parallel",
+    "year": "2024",
+    "count": 52,
+    "section": "2.2 DeltaNet",
+    "url": "https://arxiv.org/html/2406.06484#S2.SS2"
+   },
+   {
+    "key": "t6",
+    "paper": "Gated Delta Networks",
+    "year": "2024",
+    "count": 17,
+    "section": "2.1 Linear Attention with decay",
+    "url": "https://arxiv.org/html/2412.06464#S2.SS1"
+   },
+   {
+    "key": "t7",
+    "paper": "Kimi Linear",
+    "year": "2025",
+    "count": 41,
+    "section": "7.1 Linear Attention",
+    "url": "https://arxiv.org/html/2510.26692#S7.SS1.SSS0.Px1"
+   }
+  ]
+ },
+ "recurrence": {
+  "name": "Recurrence",
+  "uses": [
+   {
+    "key": "t1",
+    "paper": "Transformers are RNNs",
+    "year": "2020",
+    "count": 17,
+    "section": "3.4 Transformers are RNNs",
+    "url": "https://arxiv.org/html/2006.16236#S3.SS4"
+   },
+   {
+    "key": "t5",
+    "paper": "DeltaNet in parallel",
+    "year": "2024",
+    "count": 43,
+    "section": "5.1 DeltaNet vs. State Space Models",
+    "url": "https://arxiv.org/html/2406.06484#S5.SS1"
+   },
+   {
+    "key": "t9",
+    "paper": "What attention recalls",
+    "year": "2026",
+    "count": 57,
+    "section": "4 Recurrence controls the response mode",
+    "url": "https://arxiv.org/html/2609.04434#S4.SS0.SSS0.Px3"
+   },
+   {
+    "key": "dory",
+    "paper": "Dory 2.0",
+    "year": "2026",
+    "count": 93,
+    "section": "2 Latent Recurrent Models",
+    "url": "https://arxiv.org/html/2610.12582#S2"
+   },
+   {
+    "key": "ut",
+    "paper": "Universal Transformers",
+    "year": "2018",
+    "count": 34,
+    "section": "4 Discussion",
+    "url": "https://arxiv.org/html/1807.03819#S4"
+   }
+  ]
+ },
+ "ssm": {
+  "name": "State space models",
+  "uses": [
+   {
+    "key": "t3",
+    "paper": "Mamba",
+    "year": "2023",
+    "count": 17,
+    "section": "2 State Space Models",
+    "url": "https://arxiv.org/html/2312.00752#S2"
+   },
+   {
+    "key": "t4",
+    "paper": "Mamba-2",
+    "year": "2024",
+    "count": 79,
+    "section": "3.3 State Space Models are Semiseparable Matrices",
+    "url": "https://arxiv.org/html/2405.21060#S3.SS3"
+   },
+   {
+    "key": "t5",
+    "paper": "DeltaNet in parallel",
+    "year": "2024",
+    "count": 8,
+    "section": "5.1 DeltaNet vs. State Space Models",
+    "url": "https://arxiv.org/html/2406.06484#S5.SS1"
+   }
+  ]
+ },
+ "gate": {
+  "name": "Gates",
+  "uses": [
+   {
+    "key": "t3",
+    "paper": "Mamba",
+    "year": "2023",
+    "count": 44,
+    "section": "3.5.1 Connection to Gating Mechanisms",
+    "url": "https://arxiv.org/html/2312.00752#S3.SS5.SSS1"
+   },
+   {
+    "key": "t6",
+    "paper": "Gated Delta Networks",
+    "year": "2024",
+    "count": 89,
+    "section": "3.1 Gated Delta Rule",
+    "url": "https://arxiv.org/html/2412.06464#S3.SS1"
+   },
+   {
+    "key": "moe",
+    "paper": "The first at scale",
+    "year": "2017",
+    "count": 63,
+    "section": "2.1 Training the Gating Network",
+    "url": "https://arxiv.org/html/1701.06538#S2.SS1.SSS0.Px3"
+   },
+   {
+    "key": "t7",
+    "paper": "Kimi Linear",
+    "year": "2025",
+    "count": 46,
+    "section": "5.2 Output gate",
+    "url": "https://arxiv.org/html/2510.26692#S5.SS2.SSS0.Px1"
+   },
+   {
+    "key": "cmp",
+    "paper": "Qwen models",
+    "year": "2026",
+    "count": 62,
+    "section": "2.2 Gated Residual",
+    "url": "https://arxiv.org/html/2608.30320#S2.SS2.SSS0.Px5"
+   }
+  ]
+ },
+ "delta": {
+  "name": "Delta rule",
+  "uses": [
+   {
+    "key": "t5",
+    "paper": "DeltaNet in parallel",
+    "year": "2024",
+    "count": 90,
+    "section": "2.2 DeltaNet",
+    "url": "https://arxiv.org/html/2406.06484#S2.SS2"
+   },
+   {
+    "key": "t6",
+    "paper": "Gated Delta Networks",
+    "year": "2024",
+    "count": 119,
+    "section": "3.1 Gated Delta Rule",
+    "url": "https://arxiv.org/html/2412.06464#S3.SS1"
+   },
+   {
+    "key": "t2",
+    "paper": "Fast weight programmers",
+    "year": "2021",
+    "count": 5,
+    "section": "4.2 Improving the Programming Instruction",
+    "url": "https://arxiv.org/html/2102.11174#S4.SS2"
+   },
+   {
+    "key": "t7",
+    "paper": "Kimi Linear",
+    "year": "2025",
+    "count": 23,
+    "section": "2.2 Gated DeltaNet as Weight Decay",
+    "url": "https://arxiv.org/html/2510.26692#S2.SS2.SSS0.Px3"
+   }
+  ]
+ },
+ "params": {
+  "name": "Counting parameters",
+  "uses": [
+   {
+    "key": "m21",
+    "paper": "Megatron-LM on clusters",
+    "year": "2021",
+    "count": 33,
+    "section": "5.4.1 Tensor versus Pipeline Parallelism",
+    "url": "https://arxiv.org/html/2104.04473#S5.SS4.SSS1"
+   },
+   {
+    "key": "zero",
+    "paper": "ZeRO",
+    "year": "2019",
+    "count": 15,
+    "section": "9 Step Towards 1 Trillion Parameters",
+    "url": "https://arxiv.org/html/1910.02054#S9"
+   },
+   {
+    "key": "lc",
+    "paper": "Looped ConvNeXt",
+    "year": "2026",
+    "count": 17,
+    "section": "3.3 Model configurations",
+    "url": "https://arxiv.org/html/2612.37755#S3.SS3"
+   },
+   {
+    "key": "clu",
+    "paper": "Cluster-optimal experts",
+    "year": "2026",
+    "count": 19,
+    "section": "3.4 Sparsity and Expert Split",
+    "url": "https://arxiv.org/html/2608.10605#S3.SS4"
+   },
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 14,
+    "section": "2 Switch Transformer",
+    "url": "https://arxiv.org/html/2101.03961#S2"
+   }
+  ]
+ },
+ "flops": {
+  "name": "FLOPs",
+  "uses": [
+   {
+    "key": "clu",
+    "paper": "Cluster-optimal experts",
+    "year": "2026",
+    "count": 143,
+    "section": "2.1 From Hardware Budget to Model",
+    "url": "https://arxiv.org/html/2608.10605#S2.SS1"
+   },
+   {
+    "key": "m21",
+    "paper": "Megatron-LM on clusters",
+    "year": "2021",
+    "count": 20,
+    "section": "Appendix, Floating-Point Operations",
+    "url": "https://arxiv.org/html/2104.04473#Ax1"
+   },
+   {
+    "key": "t10",
+    "paper": "Conditional memory (Engram)",
+    "year": "2026",
+    "count": 19,
+    "section": "3.1 Compute-matched formulation",
+    "url": "https://arxiv.org/html/2601.07372#S3.SS1.SSS0.Px1"
+   },
+   {
+    "key": "sparse",
+    "paper": "Sparse Layers",
+    "year": "2026",
+    "count": 24,
+    "section": "3.2 FLOPs Accounting",
+    "url": "https://arxiv.org/html/2605.09165#S3.SS2"
+   },
+   {
+    "key": "chess",
+    "paper": "Understanding Reasoning",
+    "year": "2026",
+    "count": 16,
+    "section": "D FLOP Estimation",
+    "url": "https://arxiv.org/html/2607.16097v2#A4"
+   }
+  ]
+ },
+ "scaling": {
+  "name": "Scaling laws",
+  "uses": [
+   {
+    "key": "clu",
+    "paper": "Cluster-optimal experts",
+    "year": "2026",
+    "count": 81,
+    "section": "8 MoE Scaling Laws",
+    "url": "https://arxiv.org/html/2608.10605#S8.SS0.SSS0.Px1"
+   },
+   {
+    "key": "chess",
+    "paper": "Understanding Reasoning",
+    "year": "2026",
+    "count": 50,
+    "section": "3.3 Can Pretraining Properties Predict",
+    "url": "https://arxiv.org/html/2607.16097v2#S3.SS3"
+   },
+   {
+    "key": "smelt",
+    "paper": "SMELT",
+    "year": "2026",
+    "count": 17,
+    "section": "2 Scaling laws",
+    "url": "https://arxiv.org/html/2609.01343#S2.SS0.SSS0.Px3"
+   },
+   {
+    "key": "muon",
+    "paper": "Muon at scale",
+    "year": "2025",
+    "count": 17,
+    "section": "3.2 Scaling Law of Muon",
+    "url": "https://arxiv.org/html/2502.16982#S3.SS2"
+   },
+   {
+    "key": "t3",
+    "paper": "Mamba",
+    "year": "2023",
+    "count": 20,
+    "section": "4.2.1 Scaling Laws",
+    "url": "https://arxiv.org/html/2312.00752#S4.SS2.SSS1"
+   },
+   {
+    "key": "t7",
+    "paper": "Kimi Linear",
+    "year": "2025",
+    "count": 7,
+    "section": "5.3 Scaling Law of Kimi Linear",
+    "url": "https://arxiv.org/html/2510.26692#S5.SS3"
+   }
+  ]
+ },
+ "moe": {
+  "name": "Mixture of experts",
+  "uses": [
+   {
+    "key": "moe",
+    "paper": "The first at scale",
+    "year": "2017",
+    "count": 160,
+    "section": "2 The Structure of the Mixture-of-Experts Layer",
+    "url": "https://arxiv.org/html/1701.06538#S2"
+   },
+   {
+    "key": "ds",
+    "paper": "DeepSeekMoE",
+    "year": "2024",
+    "count": 74,
+    "section": "2 Preliminaries: Mixture-of-Experts",
+    "url": "https://arxiv.org/html/2401.06066#S2"
+   },
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 38,
+    "section": "2.3 Putting It All Together",
+    "url": "https://arxiv.org/html/2101.03961#S2.SS3"
+   },
+   {
+    "key": "clu",
+    "paper": "Cluster-optimal experts",
+    "year": "2026",
+    "count": 131,
+    "section": "3.2 MoE Layer",
+    "url": "https://arxiv.org/html/2608.10605#S3.SS2"
+   },
+   {
+    "key": "v3",
+    "paper": "Insights from DeepSeek-V3",
+    "year": "2025",
+    "count": 30,
+    "section": "2.2 Cost-Effectiveness of MoE Models",
+    "url": "https://arxiv.org/html/2505.09343#S2.SS2"
+   },
+   {
+    "key": "sparse",
+    "paper": "Sparse Layers",
+    "year": "2026",
+    "count": 116,
+    "section": "2.2 Sparse Mixture-of-Experts",
+    "url": "https://arxiv.org/html/2605.09165#S2.SS2"
+   }
+  ]
+ },
+ "router": {
+  "name": "Router",
+  "uses": [
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 58,
+    "section": "2.1 Simplifying Sparse Routing",
+    "url": "https://arxiv.org/html/2101.03961#S2.SS1"
+   },
+   {
+    "key": "clu",
+    "paper": "Cluster-optimal experts",
+    "year": "2026",
+    "count": 49,
+    "section": "3.3 Routing and Load Balancing",
+    "url": "https://arxiv.org/html/2608.10605#S3.SS3"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 34,
+    "section": "2.3.3 Quantile Balancing",
+    "url": "https://arxiv.org/html/2607.24653#S2.SS3.SSS3"
+   },
+   {
+    "key": "v3",
+    "paper": "Insights from DeepSeek-V3",
+    "year": "2025",
+    "count": 15,
+    "section": "4.3 Node-Limited Routing",
+    "url": "https://arxiv.org/html/2505.09343#S4.SS3"
+   },
+   {
+    "key": "dory",
+    "paper": "Dory 2.0",
+    "year": "2026",
+    "count": 25,
+    "section": "3.4 Cross-loop route replay",
+    "url": "https://arxiv.org/html/2610.12582#S3.SS4.SSS0.Px2"
+   }
+  ]
+ },
+ "balance": {
+  "name": "Load balancing",
+  "uses": [
+   {
+    "key": "moe",
+    "paper": "The first at scale",
+    "year": "2017",
+    "count": 5,
+    "section": "Appendix, A Load-Balancing Loss",
+    "url": "https://arxiv.org/html/1701.06538#Ax1.SS1"
+   },
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 14,
+    "section": "2.2 Efficient Sparse Routing",
+    "url": "https://arxiv.org/html/2101.03961#S2.SS2"
+   },
+   {
+    "key": "ds",
+    "paper": "DeepSeekMoE",
+    "year": "2024",
+    "count": 4,
+    "section": "3.3 Load Balance Consideration",
+    "url": "https://arxiv.org/html/2401.06066#S3.SS3"
+   },
+   {
+    "key": "clu",
+    "paper": "Cluster-optimal experts",
+    "year": "2026",
+    "count": 18,
+    "section": "3.3 Routing and Load Balancing",
+    "url": "https://arxiv.org/html/2608.10605#S3.SS3"
+   },
+   {
+    "key": "tri",
+    "paper": "Beyond trial and error",
+    "year": "2026",
+    "count": 5,
+    "section": "4.10 MoE Load-Balancing Robustness",
+    "url": "https://arxiv.org/html/2610.19423#S4.SS10"
+   }
+  ]
+ },
+ "quant": {
+  "name": "Quantization",
+  "uses": [
+   {
+    "key": "gptq",
+    "paper": "GPTQ",
+    "year": "2022",
+    "count": 123,
+    "section": "3 Optimal Brain Quantization",
+    "url": "https://arxiv.org/html/2210.17323#S3.SS0.SSS0.Px2"
+   },
+   {
+    "key": "awq",
+    "paper": "AWQ",
+    "year": "2023",
+    "count": 151,
+    "section": "3.2 Protecting Salient Weights",
+    "url": "https://arxiv.org/html/2306.00978#S3.SS2"
+   },
+   {
+    "key": "v3",
+    "paper": "Insights from DeepSeek-V3",
+    "year": "2025",
+    "count": 18,
+    "section": "3.1.2 Suggestions",
+    "url": "https://arxiv.org/html/2505.09343#S3.SS1.SSS2"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 11,
+    "section": "4.1.4 Quantization-Aware Post-Training",
+    "url": "https://arxiv.org/html/2607.24653#S4.SS1.SSS4.Px1"
+   }
+  ]
+ },
+ "lowprec": {
+  "name": "Fewer bits (FP8, INT8, half precision)",
+  "uses": [
+   {
+    "key": "v3",
+    "paper": "Insights from DeepSeek-V3",
+    "year": "2025",
+    "count": 42,
+    "section": "3.1 FP8 Mixed-Precision Training",
+    "url": "https://arxiv.org/html/2505.09343#S3.SS1"
+   },
+   {
+    "key": "awq",
+    "paper": "AWQ",
+    "year": "2023",
+    "count": 57,
+    "section": "3.1 Preserving 1% Salient Weights",
+    "url": "https://arxiv.org/html/2306.00978#S3.SS1"
+   },
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 18,
+    "section": "2.4 Improved Training Techniques",
+    "url": "https://arxiv.org/html/2101.03961#S2.SS4"
+   },
+   {
+    "key": "tt",
+    "paper": "TorchTitan",
+    "year": "2024",
+    "count": 20,
+    "section": "2.2.4 Mixed precision",
+    "url": "https://arxiv.org/html/2410.06511#S2.SS2.SSS4"
+   },
+   {
+    "key": "zero",
+    "paper": "ZeRO",
+    "year": "2019",
+    "count": 14,
+    "section": "3.1 Model States",
+    "url": "https://arxiv.org/html/1910.02054#S3.SS1"
+   }
+  ]
+ },
+ "dataparallel": {
+  "name": "Data parallel",
+  "uses": [
+   {
+    "key": "m21",
+    "paper": "Megatron-LM on clusters",
+    "year": "2021",
+    "count": 31,
+    "section": "2.1 Data Parallelism",
+    "url": "https://arxiv.org/html/2104.04473#S2.SS1"
+   },
+   {
+    "key": "tt",
+    "paper": "TorchTitan",
+    "year": "2024",
+    "count": 12,
+    "section": "2.1.2 Fully Sharded Data Parallel",
+    "url": "https://arxiv.org/html/2410.06511#S2.SS1.SSS2"
+   },
+   {
+    "key": "zero",
+    "paper": "ZeRO",
+    "year": "2019",
+    "count": 27,
+    "section": "7.1 Data Parallel Communication",
+    "url": "https://arxiv.org/html/1910.02054#S7.SS1"
+   },
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 9,
+    "section": "5.1 Data Parallelism",
+    "url": "https://arxiv.org/html/2101.03961#S5.SS1"
+   },
+   {
+    "key": "mega",
+    "paper": "MegaScale",
+    "year": "2024",
+    "count": 16,
+    "section": "2 Background",
+    "url": "https://arxiv.org/html/2402.15627#S2"
+   }
+  ]
+ },
+ "tensorparallel": {
+  "name": "Tensor parallel",
+  "uses": [
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 62,
+    "section": "3 Model Parallel Transformers",
+    "url": "https://arxiv.org/html/1909.08053#S3"
+   },
+   {
+    "key": "m21",
+    "paper": "Megatron-LM on clusters",
+    "year": "2021",
+    "count": 66,
+    "section": "2.3 Tensor Model Parallelism",
+    "url": "https://arxiv.org/html/2104.04473#S2.SS3"
+   },
+   {
+    "key": "tt",
+    "paper": "TorchTitan",
+    "year": "2024",
+    "count": 13,
+    "section": "2.1.3 Tensor Parallel",
+    "url": "https://arxiv.org/html/2410.06511#S2.SS1.SSS3"
+   },
+   {
+    "key": "t4",
+    "paper": "Mamba-2",
+    "year": "2024",
+    "count": 14,
+    "section": "8.1 Tensor Parallel",
+    "url": "https://arxiv.org/html/2405.21060#S8.SS1"
+   },
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 6,
+    "section": "5.2 Model Parallelism",
+    "url": "https://arxiv.org/html/2101.03961#S5.SS2"
+   }
+  ]
+ },
+ "pipeline": {
+  "name": "Pipeline parallel",
+  "uses": [
+   {
+    "key": "m21",
+    "paper": "Megatron-LM on clusters",
+    "year": "2021",
+    "count": 25,
+    "section": "5.3 Pipeline Parallelism",
+    "url": "https://arxiv.org/html/2104.04473#S5.SS3"
+   },
+   {
+    "key": "tt",
+    "paper": "TorchTitan",
+    "year": "2024",
+    "count": 5,
+    "section": "2.1.4 Pipeline Parallel",
+    "url": "https://arxiv.org/html/2410.06511#S2.SS1.SSS4"
+   },
+   {
+    "key": "mega",
+    "paper": "MegaScale",
+    "year": "2024",
+    "count": 13,
+    "section": "2 Background",
+    "url": "https://arxiv.org/html/2402.15627#S2"
+   },
+   {
+    "key": "zero",
+    "paper": "ZeRO",
+    "year": "2019",
+    "count": 3,
+    "section": "2.1 Data, Model and Pipeline Parallelism",
+    "url": "https://arxiv.org/html/1910.02054#S2.SS1"
+   }
+  ]
+ },
+ "allreduce": {
+  "name": "All-reduce and friends",
+  "uses": [
+   {
+    "key": "zero",
+    "paper": "ZeRO",
+    "year": "2019",
+    "count": 25,
+    "section": "7.1 Data Parallel Communication",
+    "url": "https://arxiv.org/html/1910.02054#S7.SS1"
+   },
+   {
+    "key": "m21",
+    "paper": "Megatron-LM on clusters",
+    "year": "2021",
+    "count": 17,
+    "section": "2.3 Tensor Model Parallelism",
+    "url": "https://arxiv.org/html/2104.04473#S2.SS3"
+   },
+   {
+    "key": "v3",
+    "paper": "Insights from DeepSeek-V3",
+    "year": "2025",
+    "count": 23,
+    "section": "5.1.2 Performance Analysis",
+    "url": "https://arxiv.org/html/2505.09343#S5.SS1.SSS2"
+   },
+   {
+    "key": "mega",
+    "paper": "MegaScale",
+    "year": "2024",
+    "count": 11,
+    "section": "3.2 Communication Overlapping",
+    "url": "https://arxiv.org/html/2402.15627#S3.SS2"
+   },
+   {
+    "key": "tri",
+    "paper": "Beyond trial and error",
+    "year": "2026",
+    "count": 38,
+    "section": "3.1 Sub-node benchmarking",
+    "url": "https://arxiv.org/html/2610.19423#S3.SS1.SSS0.Px3"
+   }
+  ]
+ },
+ "reward": {
+  "name": "Reward",
+  "uses": [
+   {
+    "key": "r1",
+    "paper": "DeepSeek-R1",
+    "year": "2025",
+    "count": 113,
+    "section": "2.2 Reward Design",
+    "url": "https://arxiv.org/html/2501.12948#S2.SS2"
+   },
+   {
+    "key": "tulu",
+    "paper": "Tülu 3",
+    "year": "2024",
+    "count": 82,
+    "section": "6 RL with Verifiable Rewards",
+    "url": "https://arxiv.org/html/2411.15124#S6"
+   },
+   {
+    "key": "ig",
+    "paper": "InstructGPT",
+    "year": "2022",
+    "count": 60,
+    "section": "3.5 Reward modeling",
+    "url": "https://arxiv.org/html/2203.02155#S3.SS5.SSS0.Px2"
+   },
+   {
+    "key": "grpo",
+    "paper": "GRPO (DeepSeekMath)",
+    "year": "2024",
+    "count": 66,
+    "section": "5.2.3 Reward Function",
+    "url": "https://arxiv.org/html/2402.03300#S5.SS2.SSS3.Px3"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 29,
+    "section": "3.4 Overlong Reward Shaping",
+    "url": "https://arxiv.org/html/2503.14476#S3.SS4"
+   },
+   {
+    "key": "rlp",
+    "paper": "RLP",
+    "year": "2025",
+    "count": 72,
+    "section": "2.2 Information-gain reward",
+    "url": "https://arxiv.org/html/2510.01265#S2.SS2"
+   }
+  ]
+ },
+ "expected": {
+  "name": "Expected value",
+  "uses": [
+   {
+    "key": "drg",
+    "paper": "Dr. GRPO",
+    "year": "2025",
+    "count": 21,
+    "section": "A Policy Gradient Derivations",
+    "url": "https://arxiv.org/html/2503.20783#A1"
+   },
+   {
+    "key": "dpo",
+    "paper": "DPO",
+    "year": "2023",
+    "count": 24,
+    "section": "A.1 Deriving the Optimum",
+    "url": "https://arxiv.org/html/2305.18290#A1.SS1"
+   },
+   {
+    "key": "grpo",
+    "paper": "GRPO (DeepSeekMath)",
+    "year": "2024",
+    "count": 15,
+    "section": "4.1.1 From PPO to GRPO",
+    "url": "https://arxiv.org/html/2402.03300#S4.SS1.SSS1"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 7,
+    "section": "2.1 Proximal Policy Optimization",
+    "url": "https://arxiv.org/html/2503.14476#S2.SS1"
+   },
+   {
+    "key": "sao",
+    "paper": "SAO",
+    "year": "2026",
+    "count": 5,
+    "section": "2 Preliminaries",
+    "url": "https://arxiv.org/html/2607.07508#S2"
+   }
+  ]
+ },
+ "polgrad": {
+  "name": "Policy gradient",
+  "uses": [
+   {
+    "key": "ppo",
+    "paper": "PPO",
+    "year": "2017",
+    "count": 9,
+    "section": "2.1 Policy Gradient Methods",
+    "url": "https://arxiv.org/abs/1707.06347"
+   },
+   {
+    "key": "drg",
+    "paper": "Dr. GRPO",
+    "year": "2025",
+    "count": 5,
+    "section": "A Policy Gradient Derivations",
+    "url": "https://arxiv.org/html/2503.20783#A1"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 4,
+    "section": "3.3 Token-Level Policy Gradient Loss",
+    "url": "https://arxiv.org/html/2503.14476#S3.SS3"
+   },
+   {
+    "key": "mm",
+    "paper": "MiniMax-M1 (CISPO)",
+    "year": "2025",
+    "count": 4,
+    "section": "3.1 Efficient RL Scaling with CISPO",
+    "url": "https://arxiv.org/html/2506.13585#S3.SS1"
+   },
+   {
+    "key": "gig",
+    "paper": "GiGPO",
+    "year": "2025",
+    "count": 3,
+    "section": "C Unbiasedness",
+    "url": "https://arxiv.org/html/2505.10978#A3"
+   }
+  ]
+ },
+ "advantage": {
+  "name": "Baseline and advantage",
+  "uses": [
+   {
+    "key": "gig",
+    "paper": "GiGPO",
+    "year": "2025",
+    "count": 37,
+    "section": "4.2 Step Relative Advantages",
+    "url": "https://arxiv.org/html/2505.10978#S4.SS2"
+   },
+   {
+    "key": "grpo",
+    "paper": "GRPO (DeepSeekMath)",
+    "year": "2024",
+    "count": 9,
+    "section": "4.1.1 From PPO to GRPO",
+    "url": "https://arxiv.org/html/2402.03300#S4.SS1.SSS1"
+   },
+   {
+    "key": "sao",
+    "paper": "SAO",
+    "year": "2026",
+    "count": 30,
+    "section": "3.2 Reducing Off-Policy",
+    "url": "https://arxiv.org/html/2607.07508#S3.SS2"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 4,
+    "section": "2.1 Proximal Policy Optimization",
+    "url": "https://arxiv.org/html/2503.14476#S2.SS1"
+   },
+   {
+    "key": "ppo",
+    "paper": "PPO",
+    "year": "2017",
+    "count": 5,
+    "section": "5 Algorithm",
+    "url": "https://arxiv.org/abs/1707.06347"
+   },
+   {
+    "key": "r1",
+    "paper": "DeepSeek-R1",
+    "year": "2025",
+    "count": 6,
+    "section": "A.3 A Comparison of GRPO and PPO",
+    "url": "https://arxiv.org/html/2501.12948#A1.SS3"
+   }
+  ]
+ },
+ "ratio": {
+  "name": "Ratio and clipping",
+  "uses": [
+   {
+    "key": "ppo",
+    "paper": "PPO",
+    "year": "2017",
+    "count": 9,
+    "section": "3 Clipped Surrogate Objective",
+    "url": "https://arxiv.org/abs/1707.06347"
+   },
+   {
+    "key": "sao",
+    "paper": "SAO",
+    "year": "2026",
+    "count": 14,
+    "section": "3.1 Stabilizing Asynchronous RL",
+    "url": "https://arxiv.org/html/2607.07508#S3.SS1"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 4,
+    "section": "2.1 Proximal Policy Optimization",
+    "url": "https://arxiv.org/html/2503.14476#S2.SS1"
+   },
+   {
+    "key": "mm",
+    "paper": "MiniMax-M1 (CISPO)",
+    "year": "2025",
+    "count": 4,
+    "section": "3.1 Efficient RL Scaling with CISPO",
+    "url": "https://arxiv.org/html/2506.13585#S3.SS1"
+   },
+   {
+    "key": "olmo",
+    "paper": "Olmo 3",
+    "year": "2025",
+    "count": 5,
+    "section": "4.4.1 OlmoRL Algorithmic Details",
+    "url": "https://arxiv.org/html/2512.13961#S4.SS4.SSS1"
+   }
+  ]
+ },
+ "kl": {
+  "name": "KL divergence",
+  "uses": [
+   {
+    "key": "dpo",
+    "paper": "DPO",
+    "year": "2023",
+    "count": 27,
+    "section": "6.1 How well can DPO optimize the RLHF objective",
+    "url": "https://arxiv.org/html/2305.18290#S6.SS1"
+   },
+   {
+    "key": "ig",
+    "paper": "InstructGPT",
+    "year": "2022",
+    "count": 19,
+    "section": "E.7 Optimal KL reward coefficient",
+    "url": "https://arxiv.org/html/2203.02155#A5.SS7"
+   },
+   {
+    "key": "grpo",
+    "paper": "GRPO (DeepSeekMath)",
+    "year": "2024",
+    "count": 9,
+    "section": "4.1.1 From PPO to GRPO",
+    "url": "https://arxiv.org/html/2402.03300#S4.SS1.SSS1"
+   },
+   {
+    "key": "tulu",
+    "paper": "Tülu 3",
+    "year": "2024",
+    "count": 29,
+    "section": "6.2.1 Key Findings",
+    "url": "https://arxiv.org/html/2411.15124#S6.SS2.SSS1"
+   },
+   {
+    "key": "ppo",
+    "paper": "PPO",
+    "year": "2017",
+    "count": 9,
+    "section": "4 Adaptive KL Penalty Coefficient",
+    "url": "https://arxiv.org/abs/1707.06347"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 5,
+    "section": "2.3 Removing KL Divergence",
+    "url": "https://arxiv.org/html/2503.14476#S2.SS3"
+   },
+   {
+    "key": "t10",
+    "paper": "Conditional memory (Engram)",
+    "year": "2026",
+    "count": 5,
+    "section": "6.1.1 Accelerated Prediction Convergence",
+    "url": "https://arxiv.org/html/2601.07372#S6.SS1.SSS1"
+   }
+  ]
+ },
+ "prefs": {
+  "name": "Preference pairs",
+  "uses": [
+   {
+    "key": "dpo",
+    "paper": "DPO",
+    "year": "2023",
+    "count": 70,
+    "section": "4 Direct Preference Optimization",
+    "url": "https://arxiv.org/html/2305.18290#S4"
+   },
+   {
+    "key": "ig",
+    "paper": "InstructGPT",
+    "year": "2022",
+    "count": 30,
+    "section": "3.5 Reward modeling",
+    "url": "https://arxiv.org/html/2203.02155#S3.SS5.SSS0.Px2"
+   },
+   {
+    "key": "tulu",
+    "paper": "Tülu 3",
+    "year": "2024",
+    "count": 91,
+    "section": "5.2.1 From Prompts to Preference Data",
+    "url": "https://arxiv.org/html/2411.15124#S5.SS2.SSS1"
+   },
+   {
+    "key": "olmo",
+    "paper": "Olmo 3",
+    "year": "2025",
+    "count": 41,
+    "section": "5.5 High contrast in preference pairs",
+    "url": "https://arxiv.org/html/2512.13961#S5.SS5.SSS0.Px2"
+   }
+  ]
+ },
+ "distill": {
+  "name": "Distillation",
+  "uses": [
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 32,
+    "section": "4.2 Distillation",
+    "url": "https://arxiv.org/html/2101.03961#S4.SS2"
+   },
+   {
+    "key": "r1",
+    "paper": "DeepSeek-R1",
+    "year": "2025",
+    "count": 53,
+    "section": "F DeepSeek-R1 Distillation",
+    "url": "https://arxiv.org/html/2501.12948#A6"
+   },
+   {
+    "key": "mp",
+    "paper": "MOPD",
+    "year": "2026",
+    "count": 28,
+    "section": "3.2.2 Top-k distillation",
+    "url": "https://arxiv.org/html/2606.30406#S3.SS2.SSS2"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 7,
+    "section": "4.1.3 Multi-Teacher On-Policy Distillation",
+    "url": "https://arxiv.org/html/2607.24653#S4.SS1.SSS3"
+   }
+  ]
+ },
+ "sft": {
+  "name": "Supervised fine-tuning",
+  "uses": [
+   {
+    "key": "ig",
+    "paper": "InstructGPT",
+    "year": "2022",
+    "count": 39,
+    "section": "3.5 Supervised fine-tuning",
+    "url": "https://arxiv.org/html/2203.02155#S3.SS5.SSS0.Px1"
+   },
+   {
+    "key": "tulu",
+    "paper": "Tülu 3",
+    "year": "2024",
+    "count": 169,
+    "section": "4 Supervised Finetuning",
+    "url": "https://arxiv.org/html/2411.15124#S4"
+   },
+   {
+    "key": "chess",
+    "paper": "Understanding Reasoning",
+    "year": "2026",
+    "count": 126,
+    "section": "2.2 Supervised Fine-Tuning",
+    "url": "https://arxiv.org/html/2607.16097v2#S2.SS2"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 10,
+    "section": "4.1.1 Supervised Fine-Tuning",
+    "url": "https://arxiv.org/html/2607.24653#S4.SS1.SSS1"
+   }
+  ]
+ },
+ "entropy": {
+  "name": "Entropy",
+  "uses": [
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 26,
+    "section": "3.3 Learning an Entropy-Regularized Objective",
+    "url": "https://arxiv.org/html/2510.25741v4#S3.SS3"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 20,
+    "section": "4.3 Training Dynamics",
+    "url": "https://arxiv.org/html/2503.14476#S4.SS3"
+   },
+   {
+    "key": "sparse",
+    "paper": "Sparse Layers",
+    "year": "2026",
+    "count": 11,
+    "section": "4.2 Early Exit Evaluation",
+    "url": "https://arxiv.org/html/2605.09165#S4.SS2"
+   },
+   {
+    "key": "muon",
+    "paper": "Muon at scale",
+    "year": "2025",
+    "count": 8,
+    "section": "3.4 Dynamics of Singular Spectrum",
+    "url": "https://arxiv.org/html/2502.16982#S3.SS4"
+   }
+  ]
+ },
+ "speculative": {
+  "name": "Speculative decoding",
+  "uses": [
+   {
+    "key": "think",
+    "paper": "Do Loops Count as Reasoning Steps?",
+    "year": "2026",
+    "count": 13,
+    "section": "6 Combining speculative decoding and KV sharing",
+    "url": "https://arxiv.org/html/2612.25599#S6.SS0.SSS0.Px4"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 3,
+    "section": "4.1.4 Draft Model Fine-Tuning",
+    "url": "https://arxiv.org/html/2607.24653#S4.SS1.SSS4.Px2"
+   },
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 3,
+    "section": "7.3 Built-in draft model",
+    "url": "https://arxiv.org/html/2510.25741v4#S7.SS3.SSS0.Px1"
+   }
+  ]
+ },
+ "chinfer": {
+  "name": "Chain of thought",
+  "uses": [
+   {
+    "key": "grpo",
+    "paper": "GRPO (DeepSeekMath)",
+    "year": "2024",
+    "count": 18,
+    "section": "4.2 Training and Evaluating DeepSeekMath-RL",
+    "url": "https://arxiv.org/html/2402.03300#S4.SS2"
+   },
+   {
+    "key": "r1",
+    "paper": "DeepSeek-R1",
+    "year": "2025",
+    "count": 16,
+    "section": "H.1 Chain-of-thought Reasoning",
+    "url": "https://arxiv.org/html/2501.12948#A8.SS1"
+   },
+   {
+    "key": "think",
+    "paper": "Do Loops Count as Reasoning Steps?",
+    "year": "2026",
+    "count": 5,
+    "section": "2 Simulating chain-of-thought",
+    "url": "https://arxiv.org/html/2612.25599#S2.SS0.SSS0.Px2"
+   },
+   {
+    "key": "lt",
+    "paper": "Looped Transformers",
+    "year": "2026",
+    "count": 5,
+    "section": "D.2 Simulation of chain-of-thought",
+    "url": "https://arxiv.org/html/2611.35712#A4.SS2.SSS0.Px5"
+   }
+  ]
+ },
+ "init": {
+  "name": "Starting weights",
+  "uses": [
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 1,
+    "section": "2.4 Improved Training and Fine-Tuning Techniques",
+    "url": "https://arxiv.org/html/2101.03961#S2.SS4"
+   },
+   {
+    "key": "t3",
+    "paper": "Mamba",
+    "year": "2023",
+    "count": 1,
+    "section": "4.6.2 Selective SSM",
+    "url": "https://arxiv.org/html/2312.00752#S4.SS6.SSS2"
+   },
+   {
+    "key": "clu",
+    "paper": "Cluster-optimal experts",
+    "year": "2026",
+    "count": 1,
+    "section": "A Initialization",
+    "url": "https://arxiv.org/html/2608.10605#A1.SS1.SSS0.Px4"
+   }
+  ]
+ },
+ "attnres": {
+  "name": "Gated and attention residuals",
+  "uses": [
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 1,
+    "section": "2.2 Attention Residuals",
+    "url": "https://arxiv.org/html/2607.24653#S2.SS2"
+   },
+   {
+    "key": "cmp",
+    "paper": "Qwen models",
+    "year": "2026",
+    "count": 1,
+    "section": "2.2 Gated Residual",
+    "url": "https://arxiv.org/html/2608.30320#S2.SS2.SSS0.Px5"
+   }
+  ]
+ },
+ "dropout": {
+  "name": "Dropout",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 1,
+    "section": "5.4 Residual Dropout",
+    "url": "https://arxiv.org/html/1706.03762#S5.SS4.SSS0.Px1"
+   },
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 1,
+    "section": "2.4 Improved Training and Fine-Tuning Techniques",
+    "url": "https://arxiv.org/html/2101.03961#S2.SS4"
+   },
+   {
+    "key": "m19",
+    "paper": "Megatron-LM",
+    "year": "2019",
+    "count": 1,
+    "section": "B.2 Model Parallel Random Number Generation",
+    "url": "https://arxiv.org/html/1909.08053#A2.SS2"
+   }
+  ]
+ },
+ "smooth": {
+  "name": "Label smoothing",
+  "uses": [
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 1,
+    "section": "5.4 Label Smoothing",
+    "url": "https://arxiv.org/html/1706.03762#S5.SS4.SSS0.Px2"
+   }
+  ]
+ },
+ "overfit": {
+  "name": "Overfitting and validation loss",
+  "uses": [
+   {
+    "key": "scal",
+    "paper": "Scaling looped models",
+    "year": "2026",
+    "count": 1,
+    "section": "4.2 From scratch, the same depth without shared weights overfits",
+    "url": "https://arxiv.org/html/2612.13385#S4.SS2.SSS0.Px2"
+   },
+   {
+    "key": "ig",
+    "paper": "InstructGPT",
+    "year": "2022",
+    "count": 1,
+    "section": "3.5 Supervised fine-tuning",
+    "url": "https://arxiv.org/html/2203.02155#S3.SS5.SSS0.Px1"
+   },
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 1,
+    "section": "2.4 Improved Training and Fine-Tuning Techniques",
+    "url": "https://arxiv.org/html/2101.03961#S2.SS4"
+   },
+   {
+    "key": "loopie",
+    "paper": "Loopie",
+    "year": "2026",
+    "count": 1,
+    "section": "4.1 Pre-training-scale optimization",
+    "url": "https://arxiv.org/html/2607.16051#S4.SS1.SSS0.Px2"
+   }
+  ]
+ },
+ "bpe": {
+  "name": "Byte pair encoding and vocabulary",
+  "uses": [
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 1,
+    "section": "2.1 Tokenizer",
+    "url": "https://arxiv.org/html/2302.13971#S2.SS1.SSS0.Px8"
+   },
+   {
+    "key": "tf",
+    "paper": "The Transformer",
+    "year": "2017",
+    "count": 1,
+    "section": "5.1 Training Data and Batching",
+    "url": "https://arxiv.org/html/1706.03762#S5.SS1"
+   },
+   {
+    "key": "ds",
+    "paper": "DeepSeekMoE",
+    "year": "2024",
+    "count": 1,
+    "section": "4.1.1 Training Data and Tokenization",
+    "url": "https://arxiv.org/html/2401.06066#S4.SS1.SSS1"
+   },
+   {
+    "key": "interplay",
+    "paper": "Interplay",
+    "year": "2025",
+    "count": 1,
+    "section": "A.3.2 Tokenizer and Input Representation",
+    "url": "https://arxiv.org/html/2512.07783#A1.SS3.SSS2"
+   }
+  ]
+ },
+ "gqa": {
+  "name": "Shared keys and values (GQA, MQA)",
+  "uses": [
+   {
+    "key": "v3",
+    "paper": "Insights from DeepSeek-V3",
+    "year": "2025",
+    "count": 1,
+    "section": "2.1.2 Reducing KV Cache with MLA",
+    "url": "https://arxiv.org/html/2505.09343#S2.SS1.SSS2"
+   },
+   {
+    "key": "cmp",
+    "paper": "Qwen models",
+    "year": "2026",
+    "count": 1,
+    "section": "2.1.2 Implementation Details",
+    "url": "https://arxiv.org/html/2608.30320#S2.SS1.SSS2.Px4"
+   },
+   {
+    "key": "t7",
+    "paper": "Kimi Linear",
+    "year": "2025",
+    "count": 1,
+    "section": "4 No Position Encoding for MLA Layers",
+    "url": "https://arxiv.org/html/2510.26692#S4.SS0.SSS0.Px3"
+   }
+  ]
+ },
+ "mla": {
+  "name": "Latent attention (MLA)",
+  "uses": [
+   {
+    "key": "v3",
+    "paper": "Insights from DeepSeek-V3",
+    "year": "2025",
+    "count": 1,
+    "section": "2.1.2 Reducing KV Cache with MLA",
+    "url": "https://arxiv.org/html/2505.09343#S2.SS1.SSS2"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 1,
+    "section": "2.1.2 Gated MLA",
+    "url": "https://arxiv.org/html/2607.24653#S2.SS1.SSS2"
+   },
+   {
+    "key": "t7",
+    "paper": "Kimi Linear",
+    "year": "2025",
+    "count": 1,
+    "section": "5.5.1 Pretrain results",
+    "url": "https://arxiv.org/html/2510.26692#S5.SS5.SSS1.Px1"
+   }
+  ]
+ },
+ "prefill": {
+  "name": "Prefill and decoding",
+  "uses": [
+   {
+    "key": "t9",
+    "paper": "What attention recalls",
+    "year": "2026",
+    "count": 1,
+    "section": "1 Introduction",
+    "url": "https://arxiv.org/html/2609.04434#S1"
+   },
+   {
+    "key": "mp",
+    "paper": "MOPD",
+    "year": "2026",
+    "count": 1,
+    "section": "3.3 Infrastructure",
+    "url": "https://arxiv.org/html/2606.30406#S3.SS3"
+   },
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 1,
+    "section": "5.4.2 Prefilling Phase",
+    "url": "https://arxiv.org/html/2510.25741v4#S5.SS4.SSS2.Px1"
+   }
+  ]
+ },
+ "prefix": {
+  "name": "Prefix sharing",
+  "uses": [
+   {
+    "key": "sgl",
+    "paper": "SGLang",
+    "year": "2023",
+    "count": 1,
+    "section": "3 Efficient KV Cache Reuse with RadixAttention",
+    "url": "https://arxiv.org/html/2312.07104#S3"
+   },
+   {
+    "key": "vllm",
+    "paper": "vLLM",
+    "year": "2023",
+    "count": 1,
+    "section": "4.4 Application to Other Decoding Scenarios",
+    "url": "https://arxiv.org/html/2309.06180#S4.SS4"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 1,
+    "section": "5.4.1 KDA-Aware Prefix Cache Management",
+    "url": "https://arxiv.org/html/2607.24653#S5.SS4.SSS1"
+   }
+  ]
+ },
+ "paging": {
+  "name": "Paged attention",
+  "uses": [
+   {
+    "key": "vllm",
+    "paper": "vLLM",
+    "year": "2023",
+    "count": 1,
+    "section": "4.1 PagedAttention",
+    "url": "https://arxiv.org/html/2309.06180#S4.SS1"
+   }
+  ]
+ },
+ "chinchilla": {
+  "name": "Chinchilla balance",
+  "uses": [
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 1,
+    "section": "1 Introduction",
+    "url": "https://arxiv.org/html/2302.13971#S1"
+   },
+   {
+    "key": "smelt",
+    "paper": "SMELT",
+    "year": "2026",
+    "count": 1,
+    "section": "2 Scaling laws",
+    "url": "https://arxiv.org/html/2609.01343#S2.SS0.SSS0.Px3"
+   },
+   {
+    "key": "chess",
+    "paper": "Understanding Reasoning",
+    "year": "2026",
+    "count": 1,
+    "section": "3.3 Can Pretraining Properties Predict",
+    "url": "https://arxiv.org/html/2607.16097v2#S3.SS3"
+   }
+  ]
+ },
+ "bf16": {
+  "name": "BF16",
+  "uses": [
+   {
+    "key": "sw",
+    "paper": "Switch Transformers",
+    "year": "2021",
+    "count": 1,
+    "section": "2.4 Improved Training and Fine-Tuning Techniques",
+    "url": "https://arxiv.org/html/2101.03961#S2.SS4"
+   },
+   {
+    "key": "v3",
+    "paper": "Insights from DeepSeek-V3",
+    "year": "2025",
+    "count": 1,
+    "section": "3.2 LogFMT Communication Compression",
+    "url": "https://arxiv.org/html/2505.09343#S3.SS2"
+   },
+   {
+    "key": "muon",
+    "paper": "Muon at scale",
+    "year": "2025",
+    "count": 1,
+    "section": "2.2 Weight Decay",
+    "url": "https://arxiv.org/html/2502.16982#S2.SS2.SSS0.Px1"
+   }
+  ]
+ },
+ "int4": {
+  "name": "INT4 and other 4-bit formats",
+  "uses": [
+   {
+    "key": "awq",
+    "paper": "AWQ",
+    "year": "2023",
+    "count": 1,
+    "section": "1 Introduction",
+    "url": "https://arxiv.org/html/2306.00978#S1"
+   },
+   {
+    "key": "gptq",
+    "paper": "GPTQ",
+    "year": "2022",
+    "count": 1,
+    "section": "5 Language Generation",
+    "url": "https://arxiv.org/html/2210.17323#S5.SS0.SSS0.Px6"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 1,
+    "section": "4.1.4 MXFP4 Quantization-Aware Post-Training",
+    "url": "https://arxiv.org/html/2607.24653#S4.SS1.SSS4.Px1"
+   }
+  ]
+ },
+ "qat": {
+  "name": "Quantization-aware training",
+  "uses": [
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 1,
+    "section": "4.1.4 MXFP4 Quantization-Aware Post-Training",
+    "url": "https://arxiv.org/html/2607.24653#S4.SS1.SSS4.Px1"
+   }
+  ]
+ },
+ "recomp": {
+  "name": "Recomputation (checkpointing)",
+  "uses": [
+   {
+    "key": "m21",
+    "paper": "Megatron-LM on clusters",
+    "year": "2021",
+    "count": 1,
+    "section": "5.6 Activation Recomputation",
+    "url": "https://arxiv.org/html/2104.04473#S5.SS6"
+   },
+   {
+    "key": "tt",
+    "paper": "TorchTitan",
+    "year": "2024",
+    "count": 1,
+    "section": "B.6 Activation checkpointing",
+    "url": "https://arxiv.org/html/2410.06511#A2.SS6"
+   },
+   {
+    "key": "vllm",
+    "paper": "vLLM",
+    "year": "2023",
+    "count": 1,
+    "section": "7.3 Comparing Recomputation and Swapping",
+    "url": "https://arxiv.org/html/2309.06180#S7.SS3"
+   }
+  ]
+ },
+ "zeroterm": {
+  "name": "ZeRO (sharding)",
+  "uses": [
+   {
+    "key": "zero",
+    "paper": "ZeRO",
+    "year": "2019",
+    "count": 1,
+    "section": "5.1 Optimizer State Partitioning",
+    "url": "https://arxiv.org/html/1910.02054#S5.SS1"
+   },
+   {
+    "key": "tt",
+    "paper": "TorchTitan",
+    "year": "2024",
+    "count": 1,
+    "section": "2.1.2 Fully Sharded Data Parallel",
+    "url": "https://arxiv.org/html/2410.06511#S2.SS1.SSS2"
+   }
+  ]
+ },
+ "temp": {
+  "name": "Temperature and sampling",
+  "uses": [
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 1,
+    "section": "3.5 Code generation",
+    "url": "https://arxiv.org/html/2302.13971#S3.SS5"
+   },
+   {
+    "key": "olmo",
+    "paper": "Olmo 3",
+    "year": "2025",
+    "count": 1,
+    "section": "4.1.1 Evaluation Details",
+    "url": "https://arxiv.org/html/2512.13961#S4.SS1.SSS1"
+   },
+   {
+    "key": "dpo",
+    "paper": "DPO",
+    "year": "2023",
+    "count": 1,
+    "section": "6.1 How well can DPO optimize the RLHF objective",
+    "url": "https://arxiv.org/html/2305.18290#S6.SS1"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 1,
+    "section": "6.1.3 Evaluation Configurations",
+    "url": "https://arxiv.org/html/2607.24653#S6.SS1.SSS3"
+   }
+  ]
+ },
+ "topp": {
+  "name": "Top p",
+  "uses": [
+   {
+    "key": "olmo",
+    "paper": "Olmo 3",
+    "year": "2025",
+    "count": 1,
+    "section": "4.1.1 Evaluation Details",
+    "url": "https://arxiv.org/html/2512.13961#S4.SS1.SSS1"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 1,
+    "section": "6.1.3 Evaluation Configurations",
+    "url": "https://arxiv.org/html/2607.24653#S6.SS1.SSS3"
+   }
+  ]
+ },
+ "greedy": {
+  "name": "Greedy decoding",
+  "uses": [
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 1,
+    "section": "5.1 RealToxicityPrompts",
+    "url": "https://arxiv.org/html/2302.13971#S5.SS1"
+   }
+  ]
+ },
+ "rewardmodel": {
+  "name": "Reward model",
+  "uses": [
+   {
+    "key": "ig",
+    "paper": "InstructGPT",
+    "year": "2022",
+    "count": 1,
+    "section": "3.5 Reward modeling",
+    "url": "https://arxiv.org/html/2203.02155#S3.SS5.SSS0.Px2"
+   },
+   {
+    "key": "r1",
+    "paper": "DeepSeek-R1",
+    "year": "2025",
+    "count": 1,
+    "section": "3.1 Helpful Reward Model",
+    "url": "https://arxiv.org/html/2501.12948#S3.SS1.SSS0.Px1"
+   },
+   {
+    "key": "dpo",
+    "paper": "DPO",
+    "year": "2023",
+    "count": 1,
+    "section": "1 Introduction",
+    "url": "https://arxiv.org/html/2305.18290#S1"
+   },
+   {
+    "key": "grpo",
+    "paper": "GRPO (DeepSeekMath)",
+    "year": "2024",
+    "count": 1,
+    "section": "5.2.3 Reward Function",
+    "url": "https://arxiv.org/html/2402.03300#S5.SS2.SSS3.Px3"
+   }
+  ]
+ },
+ "value": {
+  "name": "Value network",
+  "uses": [
+   {
+    "key": "grpo",
+    "paper": "GRPO (DeepSeekMath)",
+    "year": "2024",
+    "count": 1,
+    "section": "4.1.1 From PPO to GRPO",
+    "url": "https://arxiv.org/html/2402.03300#S4.SS1.SSS1"
+   },
+   {
+    "key": "sao",
+    "paper": "SAO",
+    "year": "2026",
+    "count": 1,
+    "section": "3.2 Reducing Off-Policy with Single Rollout",
+    "url": "https://arxiv.org/html/2607.07508#S3.SS2"
+   },
+   {
+    "key": "ig",
+    "paper": "InstructGPT",
+    "year": "2022",
+    "count": 1,
+    "section": "C.4 Details of RLHF training",
+    "url": "https://arxiv.org/html/2203.02155#A3.SS4"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 1,
+    "section": "2.1 Proximal Policy Optimization",
+    "url": "https://arxiv.org/html/2503.14476#S2.SS1"
+   }
+  ]
+ },
+ "gae": {
+  "name": "Advantage estimate (GAE)",
+  "uses": [
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 1,
+    "section": "2.1 Proximal Policy Optimization",
+    "url": "https://arxiv.org/html/2503.14476#S2.SS1"
+   },
+   {
+    "key": "sao",
+    "paper": "SAO",
+    "year": "2026",
+    "count": 1,
+    "section": "A.1 RL with Agentic Step as Action",
+    "url": "https://arxiv.org/html/2607.07508#A1.SS1"
+   }
+  ]
+ },
+ "hacking": {
+  "name": "Reward hacking",
+  "uses": [
+   {
+    "key": "r1",
+    "paper": "DeepSeek-R1",
+    "year": "2025",
+    "count": 1,
+    "section": "B.5 Reward Hacking",
+    "url": "https://arxiv.org/html/2501.12948#A2.SS5"
+   },
+   {
+    "key": "interplay",
+    "paper": "Interplay",
+    "year": "2025",
+    "count": 1,
+    "section": "6 Mitigating Reward Hacking via Process Supervision",
+    "url": "https://arxiv.org/html/2512.07783#S6"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 1,
+    "section": "4.2.4 Kernel Optimization Tasks",
+    "url": "https://arxiv.org/html/2607.24653#S4.SS2.SSS4"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 1,
+    "section": "2.4 Rule-based Reward Modeling",
+    "url": "https://arxiv.org/html/2503.14476#S2.SS4"
+   }
+  ]
+ },
+ "opd": {
+  "name": "On-policy distillation",
+  "uses": [
+   {
+    "key": "mp",
+    "paper": "MOPD",
+    "year": "2026",
+    "count": 1,
+    "section": "1 Introduction",
+    "url": "https://arxiv.org/html/2606.30406#S1"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 1,
+    "section": "4.1.3 Multi-Teacher On-Policy Distillation",
+    "url": "https://arxiv.org/html/2607.24653#S4.SS1.SSS3"
+   }
+  ]
+ },
+ "voting": {
+  "name": "Voting over several answers",
+  "uses": [
+   {
+    "key": "llama",
+    "paper": "LLaMA",
+    "year": "2023",
+    "count": 1,
+    "section": "3.4 Mathematical reasoning",
+    "url": "https://arxiv.org/html/2302.13971#S3.SS4"
+   },
+   {
+    "key": "r1",
+    "paper": "DeepSeek-R1",
+    "year": "2025",
+    "count": 1,
+    "section": "E.4 An Analysis on CoT Length",
+    "url": "https://arxiv.org/html/2501.12948#A5.SS4"
+   },
+   {
+    "key": "grpo",
+    "paper": "GRPO (DeepSeekMath)",
+    "year": "2024",
+    "count": 1,
+    "section": "Abstract",
+    "url": "https://arxiv.org/abs/2402.03300"
+   }
+  ]
+ },
+ "testtime": {
+  "name": "Thinking longer (test-time compute)",
+  "uses": [
+   {
+    "key": "r1",
+    "paper": "DeepSeek-R1",
+    "year": "2025",
+    "count": 1,
+    "section": "E.4 An Analysis on CoT Length",
+    "url": "https://arxiv.org/html/2501.12948#A5.SS4"
+   },
+   {
+    "key": "k3",
+    "paper": "Kimi K3",
+    "year": "2026",
+    "count": 1,
+    "section": "1 Introduction",
+    "url": "https://arxiv.org/html/2607.24653#S1"
+   },
+   {
+    "key": "mm",
+    "paper": "MiniMax-M1 (CISPO)",
+    "year": "2025",
+    "count": 1,
+    "section": "1 Introduction",
+    "url": "https://arxiv.org/html/2506.13585#S1"
+   },
+   {
+    "key": "think",
+    "paper": "Do Loops Count as Reasoning Steps?",
+    "year": "2026",
+    "count": 1,
+    "section": "6 Recurrence and Test-Time Scaling",
+    "url": "https://arxiv.org/html/2612.25599#S6"
+   }
+  ]
+ },
+ "group": {
+  "name": "Group average (GRPO)",
+  "uses": [
+   {
+    "key": "grpo",
+    "paper": "GRPO (DeepSeekMath)",
+    "year": "2024",
+    "count": 1,
+    "section": "4.1.1 From PPO to GRPO",
+    "url": "https://arxiv.org/html/2402.03300#S4.SS1.SSS1"
+   },
+   {
+    "key": "drg",
+    "paper": "Dr. GRPO",
+    "year": "2025",
+    "count": 1,
+    "section": "3.1 GRPO Leads to Biased Optimization",
+    "url": "https://arxiv.org/html/2503.20783#S3.SS1"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 1,
+    "section": "2.2 Group Relative Policy Optimization",
+    "url": "https://arxiv.org/html/2503.14476#S2.SS2"
+   },
+   {
+    "key": "sao",
+    "paper": "SAO",
+    "year": "2026",
+    "count": 1,
+    "section": "2 Preliminaries",
+    "url": "https://arxiv.org/html/2607.07508#S2"
+   },
+   {
+    "key": "gig",
+    "paper": "GiGPO",
+    "year": "2025",
+    "count": 1,
+    "section": "4.1 Episode Relative Advantages",
+    "url": "https://arxiv.org/html/2505.10978#S4.SS1"
+   }
+  ]
+ },
+ "verif": {
+  "name": "Rewards you can check (RLVR)",
+  "uses": [
+   {
+    "key": "r1",
+    "paper": "DeepSeek-R1",
+    "year": "2025",
+    "count": 1,
+    "section": "2.2 Reward Design",
+    "url": "https://arxiv.org/html/2501.12948#S2.SS2"
+   },
+   {
+    "key": "tulu",
+    "paper": "Tülu 3",
+    "year": "2024",
+    "count": 1,
+    "section": "6 Reinforcement Learning with Verifiable Rewards",
+    "url": "https://arxiv.org/html/2411.15124#S6"
+   },
+   {
+    "key": "dapo",
+    "paper": "DAPO",
+    "year": "2025",
+    "count": 1,
+    "section": "2.4 Rule-based Reward Modeling",
+    "url": "https://arxiv.org/html/2503.14476#S2.SS4"
+   },
+   {
+    "key": "olmo",
+    "paper": "Olmo 3",
+    "year": "2025",
+    "count": 1,
+    "section": "2.2 Post-training",
+    "url": "https://arxiv.org/html/2512.13961#S2.SS2"
+   }
+  ]
+ },
+ "credit": {
+  "name": "Credit for single steps",
+  "uses": [
+   {
+    "key": "gig",
+    "paper": "GiGPO",
+    "year": "2025",
+    "count": 1,
+    "section": "4.2 Step Relative Advantages",
+    "url": "https://arxiv.org/html/2505.10978#S4.SS2"
+   },
+   {
+    "key": "sao",
+    "paper": "SAO",
+    "year": "2026",
+    "count": 1,
+    "section": "3.2 Reducing Off-Policy with Single Rollout",
+    "url": "https://arxiv.org/html/2607.07508#S3.SS2"
+   }
+  ]
+ },
+ "loops": {
+  "name": "Looped layers",
+  "uses": [
+   {
+    "key": "ut",
+    "paper": "Universal Transformers",
+    "year": "2018",
+    "count": 1,
+    "section": "2.1 The Universal Transformer",
+    "url": "https://arxiv.org/html/1807.03819#S2.SS1"
+   },
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 1,
+    "section": "3.1 LoopLM Architecture",
+    "url": "https://arxiv.org/html/2510.25741v4#S3.SS1"
+   },
+   {
+    "key": "think",
+    "paper": "Do Loops Count as Reasoning Steps?",
+    "year": "2026",
+    "count": 1,
+    "section": "3 Predictive Refinement and Stepwise Reasoning",
+    "url": "https://arxiv.org/html/2612.25599#S3"
+   },
+   {
+    "key": "dory",
+    "paper": "Dory 2.0",
+    "year": "2026",
+    "count": 1,
+    "section": "2 Latent Recurrent Models",
+    "url": "https://arxiv.org/html/2610.12582#S2"
+   },
+   {
+    "key": "lc",
+    "paper": "Looped ConvNeXt",
+    "year": "2026",
+    "count": 1,
+    "section": "3.1 Blocks and passes",
+    "url": "https://arxiv.org/html/2612.37755#S3.SS1"
+   }
+  ]
+ },
+ "halting": {
+  "name": "Halting (when to stop)",
+  "uses": [
+   {
+    "key": "halt",
+    "paper": "Halting Heads",
+    "year": "2026",
+    "count": 1,
+    "section": "1 Introduction",
+    "url": "https://arxiv.org/html/2610.32246#S1"
+   },
+   {
+    "key": "ut",
+    "paper": "Universal Transformers",
+    "year": "2018",
+    "count": 1,
+    "section": "2.2 Dynamic Halting",
+    "url": "https://arxiv.org/html/1807.03819#S2.SS2"
+   },
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 1,
+    "section": "3.2 Adaptive Computation via Gating Mechanism",
+    "url": "https://arxiv.org/html/2510.25741v4#S3.SS2"
+   },
+   {
+    "key": "sparse",
+    "paper": "Sparse Layers",
+    "year": "2026",
+    "count": 1,
+    "section": "1 Introduction",
+    "url": "https://arxiv.org/html/2605.09165#S1"
+   },
+   {
+    "key": "lt",
+    "paper": "Looped Transformers",
+    "year": "2026",
+    "count": 1,
+    "section": "C.2 Halting Rules and Diagnostic Signals",
+    "url": "https://arxiv.org/html/2611.35712#A3.SS2"
+   }
+  ]
+ },
+ "latent": {
+  "name": "Thinking without words",
+  "uses": [
+   {
+    "key": "ouro",
+    "paper": "Ouro",
+    "year": "2025",
+    "count": 1,
+    "section": "6.3 Discussion",
+    "url": "https://arxiv.org/html/2510.25741v4#S6.SS3"
+   },
+   {
+    "key": "think",
+    "paper": "Do Loops Count as Reasoning Steps?",
+    "year": "2026",
+    "count": 1,
+    "section": "2 Simulating chain-of-thought in latent space",
+    "url": "https://arxiv.org/html/2612.25599#S2.SS0.SSS0.Px2"
+   },
+   {
+    "key": "lt",
+    "paper": "Looped Transformers",
+    "year": "2026",
+    "count": 1,
+    "section": "D.2 Simulation of chain-of-thought",
+    "url": "https://arxiv.org/html/2611.35712#A4.SS2.SSS0.Px5"
+   }
+  ]
+ }
+}

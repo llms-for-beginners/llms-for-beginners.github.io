@@ -1,0 +1,11 @@
+s=open('script.py').read(); c=open('scenes.py').read()
+def r(t,a,b):
+    assert t.count(a)==1,(t.count(a),a); return t.replace(a,b)
+s=r(s,"The agent starts with random numbers. It pretrains a model, trains it further, shows it worked examples, practices","The agent starts with random numbers.\",\"It pretrains a model and trains it further. Then it shows the model worked examples, practices")
+s=r(s,"need many more. The tasks come","need many more.\",\"The tasks come")
+s=r(s,"What holds the agents back? The authors looked","How do the agents work? The authors looked")
+c=r(c,"W=['It pretrains','trains it','shows it','practices','and tunes']","W=['It pretrains','and trains','shows the','practices','and tunes']")
+c=r(c,"t=cue(0,W[i])","t=cue(1,W[i])"); c=r(c,"cue(0,'what people')","cue(1,'what people')")
+c=r(c,"path([(1648,600),(1648,780),(1240,780)]","path([(1648,672),(1648,780),(1240,780)]")
+c=r(c,"cue(0,'The tasks come')","cue(1,'The tasks come')"); c=r(c,"cue(0,'And each')","cue(1,'And each')")
+open('script.py','w').write(s); open('scenes.py','w').write(c)

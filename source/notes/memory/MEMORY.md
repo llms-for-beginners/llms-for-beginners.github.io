@@ -1,0 +1,4 @@
+- [Video rules](video-rules.md) — one paper only, no own runs, flow, pauses, look at the finished video
+- [Voices](voice-may-change.md) — who speaks what: heart and michael on top papers, puck 50%, fable 60%
+- [Name videos by label](name-videos-by-label.md) — use the page node labels, not numbers
+- [Voice pauses](voice-pauses.md) — pause at new thoughts, at most about 3 s at slide changes

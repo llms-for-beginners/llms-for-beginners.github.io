@@ -1,0 +1,47 @@
+# Loopie. Thread: looping saves memory but costs time, so spend the free memory on a larger model. Main picture: workshop stations (layers).
+
+- s00.1 Title: Looped models run their layers more than once. Loopie asks if that still pays off, when a normal model gets the same training time.
+- s01.1 The price of a loop: A looped model runs its layers again. So it stores fewer weights, the numbers it has learned. But running everything twice also makes the training about twice as expensive.
+- s01.2 The price of a loop: For that price, you could train a normal model that's twice as large. And usually, that was the better deal.
+- s01.3 The price of a loop: So the fair question is: can a looped model win when both cost the same? For that, the authors first change how it loops.
+- s02.1 Two ways to loop: Think of a workshop with three stations. Usually, a chair passes all the stations, and then goes around again. In a model, the stations are layers. The authors call this model-loop.
+- s02.2 Two ways to loop: In Loopie, each station works on the chair twice, right away, and then passes it on. That's layer-loop. It's the same work in another order. How does that look in code?
+- s03.1 In the code: Model-loop is a loop around the whole stack of layers.
+- s03.2 In the code: Layer-loop sits inside a single layer. The layer runs its two parts, and then both again. It's a small change. So why does the order matter?
+- s04.1 No trip back: One reason is speed. Large models are split over many GPUs, like stations in a long hall. Each one holds a few layers.
+- s04.2 No trip back: With model-loop, the work must travel from the last GPU all the way back to the first. With layer-loop, both runs happen in the same place. Does the model also learn better that way?
+- s05.1 One layer, one job: It might. Early layers deal with raw words, and late ones with finished ideas. In a model-loop, a layer runs once early, and once late. So it may need to do two different jobs.
+- s05.2 One layer, one job: With layer-loop, the two runs are neighbors. So the job stays almost the same. Does that show in the scores?
+- s06.1 Slower start, better finish: Yes, but not at once. At first, layer-loop is a little behind. Later, it passes model-loop, and stays ahead.
+- s06.2 Slower start, better finish: So the way to loop is chosen. But the loop still doubles the work. How can it keep up with a larger normal model?
+- s07.1 Step 1: half the layers, twice: With a recipe in three steps. It starts with a normal model of 48 layers.
+- s07.2 Step 1: half the layers, twice: Step one: keep only half of the layers, and run each one twice. So the work stays about the same.
+- s07.3 Step 1: half the layers, twice: But in training, the results of every stored layer must wait in memory. Half the layers need only half of that memory. What can you do with the free space?
+- s08.1 Step 2: use the free memory: Step two: use it to work faster. A GPU can't take a whole batch of texts at once. So it works in small portions.
+- s08.2 Step 2: use the free memory: With more free memory, each portion can be twice as large. Then it needs only half as many rounds, and it's done sooner. And what's the saved time good for?
+- s09.1 Step 3: a bigger model: Step three: spend it on a bigger model. The authors try several sizes, with more layers and wider layers. And they measure the time.
+- s09.2 Step 3: a bigger model: They pick the one that takes as long as the normal model. But it does more work in that time. How is that possible?
+- s10.1 Same time, more work: It keeps the chips busier. The normal model leaves more of their power unused. So the authors match the measured time, not the number of operations.
+- s10.2 Same time, more work: Now the comparison is fair. Does Loopie win?
+- s11.1 Against a larger normal model: At first, the larger normal model is ahead. But later, Loopie passes it, and stays ahead. Or was that just luck with one size?
+- s12.1 Four sizes: To check that, the authors build four pairs, from small to larger. In each pair, both models take the same training time.
+- s12.2 Four sizes: Loopie is ahead every time, and its lead doesn't disappear in the larger models. So would more than two runs be even better?
+- s13.1 Why only two runs: The authors try two, three, and four runs. They compare each one with a model that has two, three, or four times as many layers.
+- s13.2 Why only two runs: With more runs, the gap gets wider. So extra runs add less and less, compared with extra layers. That's why Loopie stays at two.
+- s13.3 Why only two runs: The design is ready. But a design can't answer questions yet. How does it learn to think?
+- s14.1 The training pipeline: In four stages. First, it reads good text. Then, it reads a mix with a lot of code, math and science. Next, it learns from worked examples. And finally, it practices.
+- s14.2 The training pipeline: The first two stages are only about reading. What does Loopie read?
+- s15.1 Good text, read four times: Not as much text as possible. The authors choose good text, and let the model read it four times. They found before that this can work better than reading more, but worse text.
+- s15.2 Good text, read four times: Then comes the mix with code, math and science. After that, the model knows a lot. But can it solve problems?
+- s16.1 Supervised pre-training: For that, models usually learn from worked examples, in small batches. They get better at reasoning. But they forget some of their general knowledge.
+- s16.2 Supervised pre-training: Loopie uses the same kind of examples. But every step takes in about a thousand times as much text. The authors call this supervised pre-training. Does it still forget?
+- s17.1 Learning without forgetting: No. It went through the examples about ten times. Its reasoning got better, and its general knowledge did too.
+- s17.2 Learning without forgetting: The authors suspect that each step averages over so many examples that the model doesn't cling to a few. Now only the last stage is missing: practice.
+- s18.1 Practice with rewards: The model tries each problem several times, and a checker marks every answer. If some are right and some are wrong, it can learn from the difference.
+- s18.2 Practice with rewards: If all are right, or all are wrong, there's nothing to compare. So that problem is skipped. And how good is the model after all this?
+- s19.1 How good is it?: First, see how much it has read. Two other models learned from the same source, but read about seven times as much. Still, Loopie beats each of them on five of seven general tests.
+- s19.2 How good is it?: But it doesn't win everywhere. A third model read even more, and stays ahead on most tests. And in math, one of the first two is stronger. What else should you keep in mind?
+- s20.1 What to keep in mind: The cost is matched by time, on the authors' hardware. Counted in operations, Loopie does more.
+- s20.2 What to keep in mind: And two runs fit expensive training. Where answering is cheap, more runs may still be useful. The cost of answering wasn't studied yet.
+- s21.1 In short: To sum up: each layer runs twice, right away. That needs less memory, so training gets faster. And the saved time pays for a larger model.
+- s21.2 In short: So a looped model can beat a normal one, at the same training time.

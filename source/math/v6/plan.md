@@ -1,0 +1,2 @@
+One thread: how does a signal survive a long row of layers? One picture: a row of six (people, then layers).
+1. whisper fades -> layers fade. why is that bad? 2. correction travels back: vanishes, explodes. how to keep the size? 3. starting weights: only a start. must it pass every layer? 4. note instead of whisper -> shortcut. up close? 5. residual connection. helps on the way back? 6. yes. where is it used? 7. the Transformer: two parts per layer, each with a shortcut. 8. in short. No later papers.

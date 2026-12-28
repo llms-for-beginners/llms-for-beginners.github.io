@@ -1,0 +1,15 @@
+from say import build
+S=build([
+("s00",["Here are three open models of about 30 billion parameters: Nemotron, Qwen 4, and Muse Glimmer. Each one has its own way to remember a long conversation cheaply."]),
+("s01",["In a normal transformer, every new word looks back at every earlier word. To do that, each layer stores notes on all of them. So the store grows with the text.","All three models cut that cost with the same basic idea. Most layers use something cheap, and only a few look back over everything."]),
+("s02",["First, Nemotron 3 Nano, from NVIDIA. Its cheap part is a running summary. 23 layers use Mamba 2: a memory of fixed size that's updated with every word.","Only six layers use attention. They can look up exact words from far back."]),
+("s03",["Next, Qwen 4, from Alibaba. It repeats a block of four layers, ten times. Three of them use Gated DeltaNet. That's also a memory of fixed size, but it can replace old facts with new ones.","The fourth layer uses sparse attention. A small helper picks at most 2,048 earlier tokens that are worth reading."]),
+("s04",["And Muse Glimmer, from Meta. Here, the cheap part is a short window. 39 of its 52 layers only see the last 2,048 tokens.","The other 13 look at the whole text."]),
+("s05",["Say something important came up two hours ago, and now you ask about it. How would each model find it?","Nemotron has its summary, and six layers that can look up the exact line. Qwen 4 has its helper fetch the parts that look relevant. In Glimmer, the window has moved on, but 13 layers can still read everything."]),
+("s06",["They also differ in how much of the model works on each word. Nemotron and Qwen 4 have many experts, and only a few are used at a time. So only about 3 billion parameters are active.","Muse Glimmer has no experts. All of its roughly 30 billion parameters work on every word."]),
+("s07",["How were they trained? Nemotron read 25 trillion tokens. Then it learned from 18 million worked examples, and then from rewards.","Glimmer first learned to copy a larger model from Meta, called Muse Spark. After that, it practiced using tools. For Qwen 4, the model card doesn't describe the training."]),
+("s08",["How good are they? A site called Artificial Analysis gives all three the same tests. The newest Glimmer scores 34, Qwen 4 gets 25, and the newest small Nemotron gets 6.","But the first Glimmer also scored 6, with the same layers as the new one. So most of that jump comes from training, not from the design."]),
+("s09",["Speed is the other side. In a test on a small desktop computer, Qwen 4 writes about 55 tokens a second, and Glimmer about 12. That fits: Qwen 4 uses far fewer parameters for each word."]),
+("s10",["To sum up: three models, one problem. Nemotron keeps a summary. Qwen 4 can rewrite its memory, and looks up only what matters. And Glimmer uses a short window.","All of them keep a few layers that can look far back."]),
+],{'Qwen 4':'Kwen four','Mamba 2':'Mamba two','NVIDIA':'en vidia','Nemotron':'neemo tron','2,048':'two thousand and forty eight','DeltaNet':'delta net'})
+KEEP=set()

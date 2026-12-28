@@ -1,0 +1,63 @@
+1701.06538	The first at scale
+1706.03762	The Transformer
+1707.06347	PPO
+1807.03819	Universal Transformers
+1909.08053	Megatron-LM
+1910.02054	ZeRO
+2006.16236	Transformers are RNNs
+2101.03961	Switch Transformers
+2102.11174	Fast weight programmers
+2104.04473	Megatron-LM on clusters
+2203.02155	InstructGPT
+2210.17323	GPTQ
+2302.13971	LLaMA
+2305.18290	DPO
+2306.00978	AWQ
+2309.06180	vLLM
+2312.00752	Mamba
+2312.07104	SGLang
+2401.06066	DeepSeekMoE
+2402.03300	GRPO (DeepSeekMath)
+2402.15627	MegaScale
+2405.21060	Mamba-2
+2406.06484	DeltaNet in parallel
+2410.06511	TorchTitan
+2411.15124	Tülu 3
+2412.06464	Gated Delta Networks
+2501.12948	DeepSeek-R1
+2502.16982	Muon at scale
+2503.14476	DAPO
+2503.20783	Dr. GRPO
+2505.09343	Insights from DeepSeek-V3
+2505.10978	GiGPO
+2506.13585	MiniMax-M1 (CISPO)
+2510.01265	RLP
+2510.25741	Ouro
+2510.26692	Kimi Linear
+2512.07783	Interplay
+2512.13961	Olmo 3
+2512.20848	Qwen4 next to Nemotron and Muse Glimmer
+2601.02780	MiMo-V2-Flash
+2601.07372	Conditional memory (Engram)
+2602.02276	Kimi K3
+2605.09165	Sparse Layers
+2606.04272	RL Excursions
+2606.30406	MOPD
+2607.07508	SAO
+2607.16051	Loopie
+2607.16097	Understanding Reasoning
+2607.24653	
+2608.10605	Cluster-optimal experts
+2608.30320	Qwen models
+2609.01343	SMELT
+2609.04434	What attention recalls
+2610.12582	Dory 2.0
+2610.19423	Beyond trial and error
+2610.32246	Halting Heads
+2611.34821	LoopTitan
+2611.35712	Looped Transformers
+2612.13385	Scaling looped models
+2612.17333	Mini-Frontier-Lab
+2612.25599	Do Loops Count as Reasoning Steps?
+2612.37755	Looped ConvNeXt
+2612.41432	Looped weight-space programming

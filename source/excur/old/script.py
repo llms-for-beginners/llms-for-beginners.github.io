@@ -1,0 +1,22 @@
+from say import build
+S=build([
+("s00",["Practice with rewards usually comes last when a model is trained. But does it have to? This paper tries it much earlier, on models that have only read a little."]),
+("s01",["The usual order has three steps. First, the model reads a huge amount of text. Then it studies worked solutions. At the end, it practices with rewards. That's called RL, or reinforcement learning.","Is this order really needed, or is it just a habit?"]),
+("s02",["To find out, the authors train a small model from zero, with one billion weights. It reads 50 billion tokens.","On the way, they save copies: after 4 billion tokens, after 10, after 20, and so on. So they have younger and older versions of the same model."]),
+("s03",["From each copy, they try three paths. The first is only practice with rewards. The second is only worked solutions. And the third is the usual way: first solutions, then practice."]),
+("s04",["What's the difference? With a worked solution, the model sees every step, and learns to write the same.","With rewards, it has to find the steps itself. It only hears if the final number was right."]),
+("s05",["The authors measure two things. How often is the first try right? And how often is at least one of 32 tries right? The second one shows what the model can do at all.","The two can be far apart. Say each try works one time in ten. Then the chance that at least one of 32 works is about 97%."]),
+("s06",["Now the first result. After only 4 billion tokens, the model solves about 2% of simple school math questions on the first try. Then it practices with rewards. Now it's about 18%.","So practice helps, even though the model has read very little."]),
+("s07",["Here you see how much each path adds, for younger and older copies. After about 10 billion tokens, practice alone beats solutions alone.","It's even about as good as the usual way, with both steps. And it never saw a single worked solution."]),
+("s08",["But the solutions matter too. Normally, there's one for each question. If there are about 23 different ones, studying them gets much stronger. With many tries, it even beats practice.","The catch is that so many good solutions are hard to get."]),
+("s09",["For harder problems, from math contests, practice alone helps less. So what would help more: a bigger model, or better reading?","The authors try both. One model gets four times as big. The other stays small, but reads 10 billion more tokens, with a lot of math."]),
+("s10",["The bigger model starts out better, but practice doesn't add more than before. With the extra math reading, practice adds much more. So what the model has read matters more than its size."]),
+("s11",["Now a question that many people discuss: does practice only polish, or does it teach something new?","If the model has studied solutions before, the first try gets better. But the score with 32 tries drops a little. So it only polishes.","If it practices right away, both scores go up. So it finds new ways to solve the problems."]),
+("s12",["The authors have an idea why. After studying solutions, the model already knows one way to the answer, and only refines it. Without them, it has to explore."]),
+("s13",["And what happens to everything else the model knows? After studying math solutions, its scores in other subjects fall by 4 to 8 points. After practice with rewards, they stay almost the same."]),
+("s14",["So why not do both at once? In every step, the model works out two changes: one from practice, and one from solutions. Then it takes the average.","Say practice wants to move a weight up by 4, and the solutions want to move it down by 2. Then it moves up by 1."]),
+("s15",["With 32 tries, this gives the best score for every saved copy they tested. And the other subjects don't suffer. There's a price, though: on the first try, it's weaker than only practice or only solutions."]),
+("s16",["There are limits. These models are small, and they read more math than usual. It's open if this also holds for the largest models.","And very early copies are fragile. Between 4 and 10 billion tokens, practice sometimes didn't work at all."]),
+("s17",["To sum up: practice with rewards can start much earlier than usual. It depends most on what the model has read.","And used without solutions first, it can teach new ways, and the rest of the knowledge stays."]),
+],{'RL':'R L'})
+KEEP=set()

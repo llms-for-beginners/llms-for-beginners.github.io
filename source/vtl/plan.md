@@ -1,0 +1,4 @@
+One thread: keep the graphics card busy on every step. Everyday picture: a bus. Main picture: steps as rows of twelve places (the example in NVIDIA's documentation).
+1. title 2. reading, then writing: room is left -> how to run several together? 3. bus: doors open at every stop -> who may get on? 4. two limits, step 1, request 3 waits -> next step? 5. steps 2 and 3 -> the two empty places? 6. chunks -> between two steps? 7. overlap, tickets checked while driving -> anything else? 8. notes in blocks, shared beginnings -> the model itself smaller? 9. fewer bits -> only a few requests? 10. guess ahead -> how to use it? 11. quick start 12. in short.
+Removed: history of the build step, vLLM and SGLang, scheduler code, Blackwell and Hopper in the voice.
+Source: pages of nvidia.github.io/TensorRT-LLM: overview, paged-attention-ifb-scheduler, overlap-scheduler, kvcache, quantization, speculative-decoding, quick-start-guide.

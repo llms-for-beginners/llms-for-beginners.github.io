@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paper tree: training and inference at scale</title>
+<style>
+body{margin:0;background:#12151A;color:#ECEEF2;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:1020px;margin:0 auto;padding:28px 20px 48px}
+h1{font-size:24px;font-weight:600;margin:0 0 6px}p{font-size:15px;line-height:1.6;color:#A4ABB6;margin:0}
+svg{width:100%;height:auto;display:block;margin-top:16px}
+.n{cursor:pointer;transition:opacity .2s}.e{transition:opacity .2s}.n:focus-visible{outline:2px solid #ECEEF2;outline-offset:3px}
+.n rect{fill:#2A2140;stroke:#A283D6;stroke-width:1}.n.g rect{fill:#17303F;stroke:#8CC8E8}.n.q rect{fill:#43222E;stroke:#E88FAB}
+.th{font-size:14px;font-weight:600;fill:#ECEEF2}.ts{font-size:12px;fill:#C3C9D3}
+#info{min-height:104px;margin-top:8px}#info b{color:#ECEEF2}a{color:#8CC8E8}
+</style></head><body><main>
+<h1>How the papers connect, 2017 to 2026</h1>
+<p>Each line joins a paper to its closest earlier parent. Tap a paper to see every citation link.</p>
+<svg id="tree" viewBox="0 0 800 692" role="img" aria-label="Paper citation tree by year"><g id="years"></g><g id="edges"></g><g id="nodes"></g></svg>
+<p id="info" aria-live="polite"></p>
+<p style="font-size:13px;margin-top:16px">Citations were matched by title in each paper's reference list (checked 24 Dec 2026), so one written differently could be missed. The closest parent is a judgment, not something the papers state.</p>
+</main>
+<script>
+const R=[16,84,152,220,288,356,424,492,560,628],X=[60,208,356,504,652];
+const N={
+moe:['MoE layer','the first at scale',3,0,1,'Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer','1701.06538'],
+m19:['Megatron 2019','splits each layer',1,1,0,'Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism','1909.08053'],
+zero:['ZeRO','no spare copies',1,2,0,'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models','1910.02054'],
+sw:['Switch','one expert each',3,3,1,'Switch Transformers','2101.03961'],
+m21:['Megatron 2021','3 ways to split',2,3,0,'Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM','2104.04473'],
+gptq:['GPTQ','fixes its rounding',4,4,2,'GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers','2210.17323'],
+awq:['AWQ','protects 1%',4,5,2,'AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration','2306.00978'],
+vllm:['vLLM','paged memory',0,5,0,'Efficient Memory Management for Large Language Model Serving with PagedAttention','2309.06180'],
+sgl:['SGLang','reuses prompts',0,6,0,'SGLang: Efficient Execution of Structured Language Model Programs','2312.07104'],
+ds:['DeepSeekMoE','smaller experts',3,7,1,'DeepSeekMoE','2401.06066'],
+mega:['MegaScale','12,288 GPUs',2,7,0,'MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs','2402.15627'],
+tt:['TorchTitan','plain PyTorch',1,7,0,'TorchTitan','2410.06511'],
+muon:['Muon','better optimizer',1,8,0,'Muon is Scalable for LLM Training','2502.16982'],
+v3:['DeepSeek-V3','fits the hardware',3,8,0,'Insights into DeepSeek-V3','2505.09343'],
+clu:['Cluster-optimal','how sparse to go',3,9,0,'Compute-Optimal Is Not Cluster-Optimal','2608.10605'],
+tri:['Trial-and-error','predicts speed',2,9,0,'Beyond the Trial-and-Error Loop','2610.19423']};
+const C={zero:['m19'],sw:['moe','zero','m19'],m21:['sw','zero','m19'],awq:['gptq'],vllm:['m19'],sgl:['m19','vllm'],ds:['moe','sw','zero','m19','m21'],mega:['zero','m19','m21','gptq'],tt:['zero','m21'],muon:['zero','m19'],v3:['ds','mega','gptq','awq'],clu:['moe','sw','ds','m19','mega','tt'],tri:['sw','m19','m21']};
+const E=['M572 64V220','M272 132V152','M208 108H124V356','M336 108H420V220','M124 404V424','M272 200V492','M208 176H198V584H208','M420 268V492','M356 244H346V652H356','M572 268V492','M572 540V560','M632 516H642V652H632','M716 336V356'];
+const $=i=>document.getElementById(i);
+function el(t,a,p,s){const o=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in a)o.setAttribute(k,a[k]);if(s)o.textContent=s;p.appendChild(o);return o}
+[['2017',0],['2019',1],['2021',3],['2022',4],['2023',5],['2024',7],['2025',8],['2026',9]].forEach(y=>el('text',{class:'th',x:8,y:R[y[1]]+29},$('years'),y[0]));
+E.forEach(d=>el('path',{d,fill:'none',class:'e',stroke:'#77808E','stroke-width':1.5},$('edges')));
+const G={};let sel=null;
+for(const k in N){const [t,s,c,r,g]=N[k],x=X[c],y=R[r],o=el('g',{class:'n'+['',' g',' q'][g],role:'button',tabindex:0},$('nodes'));
+el('rect',{x,y,width:128,height:48,rx:6},o);el('text',{class:'th',x:x+64,y:y+21,'text-anchor':'middle'},o,t);el('text',{class:'ts',x:x+64,y:y+38,'text-anchor':'middle'},o,s);
+o.onclick=()=>pick(k);o.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(k)}};G[k]=o}
+const nm=a=>a.length?a.map(k=>N[k][0]).join(', '):'none in this set';
+function pick(k){sel=sel===k?null:k;const a=sel?(C[sel]||[]):[],b=sel?Object.keys(C).filter(j=>C[j].includes(sel)):[];
+document.querySelectorAll('.e').forEach(e=>e.style.opacity=sel?.15:1);
+for(const j in G){const q=G[j].querySelector('rect').style,i=a.includes(j),u=b.includes(j);G[j].style.opacity=!sel||j===sel||i||u?1:.2;q.stroke=i?'#F2A04A':u?'#7DCB8E':'';q.strokeWidth=j===sel?3:i||u?2.5:'';q.strokeDasharray=u?'6 4':''}
+$('info').innerHTML=sel?'<b>'+N[sel][5]+'</b> · <a target="_blank" rel="noopener" href="https://arxiv.org/abs/'+N[sel][6]+'">arxiv.org/abs/'+N[sel][6]+'</a><br>Cites (solid orange): '+nm(a)+'<br>Cited by (dashed green): '+nm(b):'<b>Purple:</b> training and running at scale. <b>Blue:</b> mixture of experts. <b>Pink:</b> making models smaller.'}
+pick(null);
+</script></body></html>

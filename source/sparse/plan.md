@@ -1,0 +1,38 @@
+# Sparse Layers. Thread: a repeated big block does the same thing twice; experts let each loop do something new. Question tests moved next to the main result.
+
+- s00.1 Title: Looped models reuse their layers, so they stay small. But do they keep up when you give them more computing? This paper says yes, if you add experts.
+- s01.1 Same work, half the layers: A normal model runs each word through a tall stack of different layers. A looped model has only half of them, and runs them twice. That's the same work, but only half the layers to store.
+- s01.2 Same work, half the layers: But with the same amount of computing, looped models have usually come out worse than normal ones. Why is that?
+- s02.1 The weak spot: Each layer has two parts. One looks around at the other words. The other is a big block that works on each word alone.
+- s02.2 The weak spot: The authors suspect the big block. It treats every word the same way. And in the second loop, it does the same thing again. How could a layer do something new?
+- s03.1 Eight experts, two at work: With experts. Instead of one big block, there are eight small ones. A router looks at each word, and picks two of them. The other six rest.
+- s03.2 Eight experts, two at work: Another word can get two other experts. So different words get different treatment. But is it really the experts that help?
+- s04.1 Four models: To find out, the authors compare four models. Two are normal, and two are looped. In each pair, one has the big block, and the other has experts.
+- s04.2 Four models: For each word, all four run the same number of layers. The looped ones have half as many, and run them twice. What does such a loop look like in code?
+- s05.1 The loop in code: It's very short. This line says: repeat this for every loop. And this one runs the whole stack of layers on the words, which are called x.
+- s05.2 The loop in code: The result is stored in x again. So the next loop starts with it. Now, how do you compare four such models fairly?
+- s06.1 A fair count: Give all of them the same computing. For that, the authors count the weights that are used for a word, not the ones that are only stored.
+- s06.2 A fair count: Take a small example. The big block uses all its weights for each word. Two experts, each half as big, use just as many. The other six are stored, but cost no work. So how big should each model be?
+- s07.1 Finding the best size: With a fixed budget, there's a choice. A big model can only read a little text. A small model can read a lot. Somewhere in between is the best size.
+- s07.2 Finding the best size: The authors search for it at four budgets. Then they connect the best points. This line shows how a model improves with more computing. Which of the four gets the best line?
+- s08.1 Experts fix the loop: Lower means fewer mistakes. The looped model alone stays behind the normal one. With experts, it moves ahead.
+- s08.2 Experts fix the loop: Experts without a loop do even better, but that model has to store the most. Do the better lines also mean better answers?
+- s16.1 Question tests: On eight question tests, the scores are nearly the same. The difference is too small to say who's better.
+- s16.2 Question tests: But the looped model with experts stores fewer weights than the normal one. So it does the same job with less memory. Why do experts help a loop so much?
+- s09.1 Same layer, new job: Follow one word through one layer. In the first loop, the router picks two experts.
+- s09.2 Same layer, new job: Now the word comes back, and it has changed. So the same router may pick a different pair. It's the same layer, but it does a different job. Does that really happen?
+- s10.1 How often do experts change?: Yes, most of the time. In most layers, many words get two completely new experts. Most of the others keep one and change one. Only a few get the same two again.
+- s10.2 How often do experts change?: One layer is different. Layer seven often sticks with the same experts. The authors can only guess why. So experts help the loop. Does the loop have a strength of its own?
+- s11.1 Stopping early: It does. After the first loop, the model can already try to answer. If it's sure enough, it skips the second loop. But how does it know that it's sure?
+- s12.1 How sure is it?: It looks at the chances for the next word. If one word gets nearly all of the chance, the model is quite sure. If four words get the same chance, it isn't.
+- s12.2 How sure is it?: Entropy turns this into one number. The less sure the model is, the higher the number. If it's below a limit, the word can stop early. But is an early answer any good?
+- s13.1 Why stopping works here: In a normal model, that's a problem. Only the last layers learned to give an answer. The layers in the middle never did.
+- s13.2 Why stopping works here: In a looped model, every loop ends with the same layers that give the final answer. So they already know how to answer after the first loop. Can you see that in the results?
+- s14.1 Close after one loop: Yes. After the first loop, about two thirds of the words are already close to their final answer.
+- s14.2 Close after one loop: In a model with experts, but without a loop, it's less than a third at the same depth. So what happens if we really stop early?
+- s15.1 Skipping some work: Now all models skip a tenth of the work. The longer the bar, the more mistakes. The two looped models have the fewest. The normal model makes more. And experts without a loop suffer the most.
+- s15.2 Skipping some work: More loops give more places to stop. For the looped model with experts, a very short stack with many loops worked best most of the time. Is the case closed, then?
+- s17.1 Limits: Not quite. All these models are small. The authors want to test bigger ones next.
+- s17.2 Limits: And the savings from stopping early are calculated. They weren't timed on a real system.
+- s18.1 In short: To sum up: a loop with one big block repeats itself. With experts, each loop can do something new.
+- s18.2 In short: And because every loop ends with the layers that answer, looped models are good at stopping early.

@@ -1,0 +1,33 @@
+# --- Videos: not in the repository for now ---
+*.mp4
+
+# --- Old versions ---
+/originals-archive/
+/originals-backup/
+/source/originals-backup/
+/core-concepts/
+/math/
+/sound-check/
+/*.mp3
+/*.tar.gz
+
+# --- Work files, made again by the scripts ---
+seg/
+still/
+aud/
+aud-*/
+full.wav
+sheet*.jpg
+list.txt
+meta.txt
+slides-*/
+*-voicetest/
+*.wav
+*.flac
+*.part[0-9]*
+__pycache__/
+*.pyc
+
+# --- Other people's work: papers and their code ---
+/source/sources/papers/
+src_code/

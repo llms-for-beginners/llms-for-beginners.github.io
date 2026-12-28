@@ -1,0 +1,18 @@
+s=open('script.py').read(); c=open('scenes.py').read()
+def r(t,a,b):
+    assert t.count(a)==1,(t.count(a),a); return t.replace(a,b)
+s=r(s,'It reads 50 billion tokens. On the way','It reads 50 billion tokens.","On the way')
+s=r(s,"There's a price, though: the first try gets a bit weaker.","There's a price, though: on the first try, it's weaker than only practice or only solutions.")
+c=r(c,"u=cue(0,'they save')","u=cue(1,'they save')"); 
+c=r(c,"tt=cue(0,w)+(.4 if i==4 else 0); s=80+n*2.2","tt=cue(1,w)+(.4 if i==4 else 0); s=70+n*1.2")
+c=r(c,"label(1500,260,'saved copies'","label(1640,260,'saved copies'")
+c=r(c,"t,u=cue(0,'How often is the'),cue(0,'And how often')","t,u=.1,cue(0,'And how often')")
+c=r(c,"t=cue(0,\"there's one\"); u=","t=.1; u=")
+c=r(c,"'the same, but more reliable',cue(0,'only polish')","'the same, but more reliable',.1")
+c=r(c,"330,'','right',t0","330,'','right answers',t0")
+c=r(c,"base=[150,260,190]","base=[150,260,150]")
+c=r(c,"cue(0,'Then it takes')","cue(0,'Then it takes')-.9")
+c=r(c,"label(1580,330,'other","label(1580,285,'other"); c=r(c,"label(1580,380,'don","label(1580,335,'don")
+c=r(c,"label(1580,470,'first try a bit weaker',cue(0,'the first try')","label(1580,415,'first try is weaker',cue(0,'on the first try')")
+c=r(c,"text(155,394,'✓' if 0 else '1'","text(155,394,'1'")
+open('script.py','w').write(s); open('scenes.py','w').write(c)
