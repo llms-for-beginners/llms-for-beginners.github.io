@@ -114,6 +114,6 @@ $('side').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(
 $('ix').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)choose(g.dataset.go,'ix')});
 document.addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause()),true);
 $('info').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){choose(g.dataset.go,'info');return}
- const b=e.target.closest('button.th');if(!b)return;const d=document.createElement('div');d.className='th';const v=document.createElement('video');v.controls=true;v.playsInline=true;v.poster=b.querySelector('img').src;v.src='https://github.com/meetsitaram/llms-for-beginners/releases/download/videos/'+PUB(b.dataset.v)+'.mp4';v.setAttribute('aria-label',b.getAttribute('aria-label').replace('Play the video: ',''));d.append(v);b.replaceWith(d);v.focus();v.play().catch(()=>{})});
+ const b=e.target.closest('button.th');if(!b)return;const d=document.createElement('div');d.className='th';const v=document.createElement('video');v.controls=true;v.playsInline=true;v.poster=b.querySelector('img').src;v.src='https://github.com/llms-for-beginners/llms-for-beginners.github.io/releases/download/videos/'+PUB(b.dataset.v)+'.mp4';v.setAttribute('aria-label',b.getAttribute('aria-label').replace('Play the video: ',''));d.append(v);b.replaceWith(d);v.focus();v.play().catch(()=>{})});
 }
 </script></body></html>
