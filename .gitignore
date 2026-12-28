@@ -1,4 +1,4 @@
-# --- Videos: not in the repository for now ---
+# --- Videos: only the finished ones, see the end of this file ---
 *.mp4
 
 # --- Old versions ---
@@ -34,3 +34,4 @@ src_code/
 
 # the finished videos are kept, everything else that ends in .mp4 is not
 !/source/rendered/*.mp4
+!/mopd-explained.mp4
