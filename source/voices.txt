@@ -52,6 +52,7 @@ halt am_michael   # Halting Heads
 ig am_michael   # InstructGPT
 interplay af_heart   # Interplay
 k3prev am_michael   # Kimi K3
+k3 am_michael   # Kimi K3, the full video
 kimil af_heart   # Kimi Linear
 lcv2 bm_fable   # Looped ConvNeXt
 linattn am_michael   # Transformers are RNNs
