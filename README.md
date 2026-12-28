@@ -2,7 +2,7 @@
 
 Explainer videos about AI papers and the math behind them, made from scripts.
 
-**Watch them here: [meetsitaram.github.io/llms-for-beginners](https://meetsitaram.github.io/llms-for-beginners/)**. New to the math? Start with the [core concepts](https://meetsitaram.github.io/llms-for-beginners/core-concepts.html).
+**Watch them here: [llms-for-beginners.github.io](https://llms-for-beginners.github.io/)**. New to the math? Start with the [core concepts](https://llms-for-beginners.github.io/core-concepts.html).
 
 ![Map of the papers: which paper builds on which, from the Transformer in 2017 to 2026](docs/papers-map.png)
 

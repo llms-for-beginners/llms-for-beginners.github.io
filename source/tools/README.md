@@ -19,4 +19,4 @@ After a video has changed, upload it again under the same name (spaces become `-
 
 After a page or cover has changed, build the site again and push it to `gh-pages`:
 
-    python3 source/tools/site.py OUT_FOLDER https://github.com/meetsitaram/llms-for-beginners/releases/download/videos
+    python3 source/tools/site.py OUT_FOLDER https://github.com/llms-for-beginners/llms-for-beginners.github.io/releases/download/videos
