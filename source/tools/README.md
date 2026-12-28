@@ -11,13 +11,12 @@ Logs go to `~/.cache/paper-video-tools`.
 
 ## The website
 
-`site.py` builds the public pages from the two pages in `source/rendered`, with the videos:
+`site.py` builds the public pages from the two pages in `source/rendered`. The finished pages are on the `gh-pages` branch. The videos they play are in the GitHub release called `videos`, so the website itself stays small.
 
-    python3 source/tools/site.py OUT_FOLDER
+After a video has changed, upload it again under the same name (spaces become `-`):
 
-- `OUT_FOLDER/site` goes to the `gh-pages` branch of this repository.
-- `OUT_FOLDER/paper-videos` goes to the `main` branch of https://github.com/llms-for-beginners/paper-videos
+    gh release upload videos source/rendered/NAME.mp4 --clobber
 
-One GitHub Pages site can hold 1 GB, so the videos are split over the two. After a video, page or cover has changed, build again and push the folder that changed as one single new commit (`git push -f`), so old versions don't pile up.
+After a page or cover has changed, build the site again and push it to `gh-pages`:
 
-The videos must come from GitHub Pages. Safari on iPad doesn't play them from a GitHub release.
+    python3 source/tools/site.py OUT_FOLDER https://github.com/llms-for-beginners/llms-for-beginners.github.io/releases/download/videos
