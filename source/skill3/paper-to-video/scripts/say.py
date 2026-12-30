@@ -12,6 +12,7 @@ def say(c,own={}):
     s=re.sub(r'\b([A-Z]{2,6})s\b',lambda m:spell(m[1])+"'s",s)   # RNNs, GPUs: the voice says a real plural only with 's
     s=re.sub(r'\b((?:[A-Z] )+[A-Z])s\b',r"\1's",s)   # the same for a plural spelled by hand: 'L S T Ms' is read 'em-ess'
     s=re.sub(r'(?<=\b[A-Z] )A\b|\bA(?= [A-Z]\b)(?! G P U| L L M)','eh',s)   # letters spelled out by hand, like 'G L A'
+    s=re.sub(r"(?<=[a-z,;] )A\b(?!')|\bA(?= (?:beats|wins|or B|and B)\b)",'eh',s)   # a label: 'A beats B', 'weight A', 'moon is A 22'
     # words with two sounds, where the voice picks the wrong one: "Anna lives", "they use it", "has to read"
     for a,b in ((r'(?<!their )(?<!our )(?<!many )(?<!of )\blives\b','livz'),(r'(?<!many )(?<!its )(?<!other )(?<!the )\buses\b','yoozes'),
                 (r"(?<!its )(?<!in )(?<!make )(?<!every )(?<!the )(?<!no )(?<!of )(?<!'s )(?<!good )(?<!real )\buse\b",'yooz'),(r'\bUse\b','Yooz'),
